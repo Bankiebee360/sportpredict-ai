@@ -1,5 +1,9 @@
 # SportPredict AI
 
+## [v0.4.0 · Five-league forecasts](EUROPE_GUIDE.md)
+
+[Read the 2026/27 results](EUROPE.md). The closing market led on probability quality. Includes a separate historical player report and weekly monitoring.
+
 ## v0.3.0 · [2025/26 market evaluation](MARKET.md)
 
 Compare Elo, Poisson and calibrated forecasts with historical market probabilities. The calibrated model scored 190/380 correct, with a worse Brier score than closing odds. The new study requires separate data downloads. The original bundled benchmark below still runs offline.
