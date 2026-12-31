@@ -1,0 +1,54 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Sporton AI · Football</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#0c1114;color:#f4f7f5;font:15px/1.5 system-ui,sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:1080px;margin:auto;padding:24px 5% 70px}header,nav,.row{display:flex;align-items:center;justify-content:space-between;gap:10px}
+header{border-bottom:1px solid #304047;padding-bottom:17px}strong{font-size:24px;letter-spacing:-1px;font-weight:850}em{color:#bff966;font-style:normal}
+small,p,footer{color:#abc0c5}small{font-size:12px}h1{font-size:clamp(32px,5vw,50px);letter-spacing:-.055em;line-height:1.1;margin:30px 0 8px}p{margin:6px 0 18px;font-size:14px}
+button,input,select{color:inherit;font:inherit;background:#182329;border:1px solid #34454d;border-radius:10px;padding:11px 14px;min-width:0}
+button,select,summary{cursor:pointer}button[aria-pressed=true]{background:#bff966;color:#10191b;font-weight:700}nav{justify-content:start;margin:21px 0 12px}nav button{flex:1;max-width:200px}
+select,input{width:50%;font-size:16px}input::placeholder{color:#acbec3}
+.grid{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(min(100%,365px),1fr))}
+article{border:1px solid #304047;background:#151f24;border-radius:16px;padding:19px;align-self:start;min-width:0}
+h2{font-size:16px;margin:24px 0 12px}h3{font-size:19px;line-height:1.25;margin:18px 0;letter-spacing:-.5px}i{font-size:13px;color:#93a8b1;font-style:normal;font-weight:400}
+.bar{display:flex;height:7px;gap:3px;margin-bottom:10px;border-radius:6px;overflow:hidden}.bar span{background:#bff966}.bar span:nth-child(2){background:#c1c8d1}.bar span:last-child{background:#76bcff}
+details{margin-top:16px;border-top:1px solid #304047;padding-top:13px;font-size:14px}summary{color:#c5d7dc;min-height:28px}details p{margin:9px 0}footer{font-size:13px;margin-top:28px}
+table{width:100%;text-align:right;border-collapse:collapse;font-size:14px}td,th{padding:14px 2px;border-bottom:1px solid #304047}th:first-child,td:first-child{text-align:left}th{color:#a7bec7;font-size:12px}a{color:#bff966}
+@media(max-width:500px){article{padding:15px}main{padding-top:15px}table{font-size:13px}select,input{padding:10px 7px}header small{font-size:11px}}
+</style>
+<main><header><strong>Sporton <em>AI</em></strong><small>FOOTBALL　/　0.5.0</small></header>
+<h1 id="title">Match centre</h1><p id="stamp"></p>
+<nav><button id="up">Fixtures</button><button id="past">Performance</button></nav>
+<div class="row"><select aria-label="League" id="league"><option value="All">All leagues</option></select><input aria-label="Search teams" type="search" id="query" placeholder="Find a team"></div>
+<section id="root"></section><footer>Times in Lagos • ESPN fixtures and squad reports • Football-Data results and closing odds. This saved view does not refresh automatically. Availability reports do not change forecast probabilities.</footer></main>
+<script>
+const data=/*SPORTON_DATA*/;
+const $=id=>document.getElementById(id), root=$('root'), league=$('league'), q=$('query');
+const esc=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;');
+const fmt=(d,o)=>new Date(d).toLocaleString('en-GB',{timeZone:'Africa/Lagos',...o});
+const day={weekday:'short',day:'numeric',month:'short',year:'numeric'},clock={hour:'2-digit',minute:'2-digit'};
+$('stamp').textContent='Snapshot · '+fmt(data.asof,{...day,...clock})+' WAT';
+for(const [k,v] of Object.entries(data.leagues))league.add(new Option(v,k));
+let historyMode=false;
+function card(f){
+ const probs=f.p, labels=['Home','Draw','Away'];
+ const bars=probs?'<div class="bar">'+probs.map(p=>'<span style="flex:'+p+'"></span>').join('')+'</div><div class="row">'+probs.map((p,i)=>'<div><small>'+labels[i]+'</small> <b>'+(100*p).toFixed(1)+'%</b></div>').join('')+'</div>':'<p>Club mapping unavailable</p>';
+ const sides=['home','away'].map((s,i)=>'<p>'+esc(f.teams[i])+' · '+(f.xi[s]?esc(f.xi[s].join(', ')):'Starting XI unavailable')+'</p>').join('');
+ return '<article><div class="row"><small>'+esc(data.leagues[f.league])+'</small><em>'+fmt(f.time,clock)+'</em></div><h3>'+esc(f.teams[0])+' <i>vs</i> '+esc(f.teams[1])+'</h3>'+bars+'<details><summary>Squad news & forecast</summary>'+sides+'<p>'+esc(f.notes.join(' • ')||'No verified injury or suspension reports available.')+'</p>'+(probs?'<p>Top estimate '+(100*Math.max(...probs)).toFixed(1)+'% · '+(Math.max(...probs)<.5?'No majority favourite':'One outcome above 50%')+'</p>':'')+'<a target="_blank" rel="noopener noreferrer" href="https://www.espn.com/soccer/match/_/gameId/'+f.id+'">Match centre on ESPN ↗</a></details></article>';
+}
+function render(){
+ const k=league.value;
+ $('up').setAttribute('aria-pressed',!historyMode);$('past').setAttribute('aria-pressed',historyMode);
+ $('title').textContent=historyMode?'Season review':'Match centre';
+ q.hidden=historyMode;
+ if(historyMode){
+ const m=data.metrics[k];
+ root.innerHTML='<h2>2026/27 · '+m[0].n+' completed matches</h2><table><tr><th>Forecast</th><th>Accuracy</th><th>Brier</th><th>Draw Brier</th></tr>'+m.map((r,i)=>'<tr><td>'+['Sporton 0.5','Version 0.4','Market'][i]+'</td><td>'+(100*r.correct/r.n).toFixed(2)+'%</td><td>'+r.brier.toFixed(5)+'</td><td>'+r.draw.toFixed(5)+'</td></tr>').join('')+'</table><p>Lower Brier scores mean better probabilities. Market estimates use margin-adjusted closing odds.</p><article><em>Draws</em><h3>'+m[0].actual+' observed · '+m[0].expected.toFixed(1)+' expected</h3>Sporton ranked a draw first in '+m[0].first+' of '+m[0].n+' matches.</article><p>Historical comparison on the same matches used to review v0.4. Future results may differ.</p>';return}
+ const matches=data.fixtures.filter(f=>(k==='All'||f.league===k)&&f.teams.join(' ').toLowerCase().includes(q.value.toLowerCase().trim()));
+ let html='<p>'+matches.length+' fixtures · '+data.days+'-day window'+(data.failed?' · '+data.failed+' feed requests unavailable':'')+'</p>';
+ const groups=new Map();
+ for(const f of matches){const d=fmt(f.time,day);if(!groups.has(d))groups.set(d,[]);groups.get(d).push(f)}
+ for(const [d,items] of groups)html+='<h2>'+d+'</h2><div class="grid">'+items.map(card).join('')+'</div>';
+ root.innerHTML=html+(matches.length?'':'<p>No matching fixtures in this snapshot. Try another league or clear the search.</p>');
+}
+$('up').onclick=()=>{historyMode=false;render()};$('past').onclick=()=>{historyMode=true;render()};league.onchange=q.oninput=render;render();
+</script></html>

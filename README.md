@@ -1,4 +1,8 @@
-# SportPredict AI
+# Sporton AI
+
+## [Sporton AI 0.5.0 · Match centre](SPORTON.md)
+
+Generate a portable football dashboard with five-league performance history, upcoming fixtures, probability estimates and squad reports. The repository URL and older command names remain compatible. Earlier reports use the original SportPredict AI name.
 
 ## [v0.4.0 · Five-league forecasts](EUROPE_GUIDE.md)
 

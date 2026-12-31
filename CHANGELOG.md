@@ -1,4 +1,8 @@
 # Release notes
+ 
+## 0.5.0
+
+- Rebrand as Sporton AI. Add league-specific calibration, a mobile dashboard, optional availability reports and scheduled snapshots.
 
 ## 0.4.0
 
