@@ -41,3 +41,24 @@ Compare models on identical held-out fixtures. Equal probabilities are a simple 
 ## Development
 
 Run `python3 -m unittest -v`. See [CONTRIBUTING.md](CONTRIBUTING.md) for suggested improvements and the review process.
+
+## Forecast and backtest
+
+Use a separate history file for each competition. See [history.csv](history.csv) for six fictional matches. Use ISO dates (YYYY-MM-DD), unique fixture IDs, consistent case-sensitive team names and completed results only.
+
+    python3 forecast.py history.csv --predict North South
+
+For a future fixture, include only data available before kickoff. The example returns home 44.44%, draw 22.22%, away 33.33%. These are estimates from a simple statistical baseline.
+
+To replay historical matches and score the resulting forecasts, run
+
+    python3 forecast.py history.csv > predictions.csv
+    python3 sportpredict.py predictions.csv
+
+The replay sorts the input, predicts all fixtures on one date, then learns that day's results. It includes cold starts. Each outcome starts with one pseudo-count. Add home-team wins and away-team losses to the home count, both teams' draws to the draw count, and home-team losses and away-team wins to the away count. Divide by the total. Two unseen teams start at equal probabilities.
+
+The model counts previous head-to-head games once per team. It does not adjust for venue, opponent strength, injuries or recency. On the fictional history it scores 0.700045 versus 0.666667 for equal probabilities (lower is better). No real-world advantage has been demonstrated.
+
+## License
+
+[MIT](LICENSE). This repository covers the standalone toolkit only.
