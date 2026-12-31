@@ -1,5 +1,11 @@
 # Release notes
- 
+
+## 0.5.1 · 2026-12-31
+
+- Add offline setup, expected output, task navigation and CSV troubleshooting.
+- Add a contributor walkthrough, pull request checklist and two starter issues.
+- Forecasts, model weights, CLI output and data sources are unchanged.
+
 ## 0.5.0
 
 - Rebrand as Sporton AI. Add league-specific calibration, a mobile dashboard, optional availability reports and scheduled snapshots.
