@@ -1,5 +1,15 @@
 # Release notes
 
+## 0.3.0
+
+- Add historical goals and xG, discounted team rates, Poisson forecasts and draw calibration.
+- Compare against margin-adjusted odds with weekly resampling, reliability bins and overfitting warnings.
+- Add a verified data downloader, replay log and [2025/26 report](MARKET.md).
+
+## 0.2.0 development
+
+- Add Elo with home advantage and form, plus the four-season benchmark.
+
 ## 0.1.0
 
 - Generate three-way probabilities from dated team results.

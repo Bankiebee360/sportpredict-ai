@@ -1,5 +1,9 @@
 # SportPredict AI
 
+## v0.3.0 · [2025/26 market evaluation](MARKET.md)
+
+Compare Elo, Poisson and calibrated forecasts with historical market probabilities. The calibrated model scored 190/380 correct, with a worse Brier score than closing odds. The new study requires separate data downloads. The original bundled benchmark below still runs offline.
+
 How well did your match probabilities hold up after the final whistle? This Python toolkit evaluates forecasts for sports with three possible results. It runs offline with no dependencies beyond Python 3.10 or newer. It runs independently of the hosted app.
 
 ## Premier League benchmark
