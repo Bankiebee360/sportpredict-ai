@@ -1,5 +1,10 @@
 # Release notes
 
+## 0.4.0
+
+- Add Dixon–Coles correction, draw classification, a learned ensemble and five-league evaluation.
+- Add player performance analysis and weekly read-only GitHub Actions reports.
+
 ## 0.3.0
 
 - Add historical goals and xG, discounted team rates, Poisson forecasts and draw calibration.
