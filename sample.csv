@@ -1,0 +1,4 @@
+fixture,home,draw,away,result
+demo-01,0.70,0.20,0.10,home
+demo-02,0.30,0.40,0.30,draw
+demo-03,0.50,0.25,0.25,away

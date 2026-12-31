@@ -1,0 +1,7 @@
+date,fixture,home,away,result
+2026-01-03,A,North,South,home
+2026-01-03,B,East,West,draw
+2026-01-10,C,West,North,away
+2026-01-10,D,South,East,home
+2026-01-17,E,North,East,draw
+2026-01-17,F,West,South,away
