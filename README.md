@@ -1,6 +1,15 @@
 # SportPredict AI
 
-How well did your match probabilities hold up after the final whistle? This Python toolkit evaluates forecasts for sports with three possible results. It runs offline with no dependencies beyond Python 3.10 or newer. It does not generate predictions or require the hosted app.
+How well did your match probabilities hold up after the final whistle? This Python toolkit evaluates forecasts for sports with three possible results. It runs offline with no dependencies beyond Python 3.10 or newer. It runs independently of the hosted app.
+
+## Premier League benchmark
+
+[Read the results and limitations](REPORT.md) for 760 out-of-sample forecasts after 760 warm-up matches. The repository includes four complete Premier League seasons from OpenFootball.
+
+    python3 benchmark.py
+    python3 elo.py epl.csv "Arsenal FC" "Liverpool FC"
+
+The second command estimates a hypothetical match using history through May 2025. Supply your own completed history for later forecasts. The Elo model gives probabilities for three outcomes but never ranks draws first.
 
 ## Try it
 
