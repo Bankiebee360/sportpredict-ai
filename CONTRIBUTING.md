@@ -1,4 +1,4 @@
-# Contributing to SportPredict AI
+# Contributing to Sporton AI
 
 Run the sample and tests described in the README before changing a metric. For a bug, share your Python version, a minimal fictional CSV, expected output and actual output.
 
