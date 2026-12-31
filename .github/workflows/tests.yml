@@ -21,3 +21,5 @@ jobs:
           python forecast.py history.csv > predictions.csv
           python sportpredict.py predictions.csv
           python forecast.py history.csv --predict North South
+          python benchmark.py
+          python elo.py epl.csv "Arsenal FC" "Liverpool FC"

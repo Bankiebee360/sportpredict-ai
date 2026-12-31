@@ -1,0 +1,1521 @@
+date,fixture,home,away,result
+2021-08-13,21-1,Brentford FC,Arsenal FC,home
+2021-08-14,21-2,Burnley FC,Brighton & Hove Albion FC,away
+2021-08-14,21-3,Chelsea FC,Crystal Palace FC,home
+2021-08-14,21-4,Everton FC,Southampton FC,home
+2021-08-14,21-5,Leicester City FC,Wolverhampton Wanderers FC,home
+2021-08-14,21-6,Manchester United FC,Leeds United FC,home
+2021-08-14,21-7,Norwich City FC,Liverpool FC,away
+2021-08-14,21-8,Watford FC,Aston Villa FC,home
+2021-08-15,21-9,Newcastle United FC,West Ham United FC,away
+2021-08-15,21-10,Tottenham Hotspur FC,Manchester City FC,home
+2021-08-21,21-11,Aston Villa FC,Newcastle United FC,home
+2021-08-21,21-12,Brighton & Hove Albion FC,Watford FC,home
+2021-08-21,21-13,Crystal Palace FC,Brentford FC,draw
+2021-08-21,21-14,Leeds United FC,Everton FC,draw
+2021-08-21,21-15,Liverpool FC,Burnley FC,home
+2021-08-21,21-16,Manchester City FC,Norwich City FC,home
+2021-08-22,21-17,Arsenal FC,Chelsea FC,away
+2021-08-22,21-18,Southampton FC,Manchester United FC,draw
+2021-08-22,21-19,Wolverhampton Wanderers FC,Tottenham Hotspur FC,away
+2021-08-23,21-20,West Ham United FC,Leicester City FC,home
+2021-08-28,21-21,Aston Villa FC,Brentford FC,draw
+2021-08-28,21-22,Brighton & Hove Albion FC,Everton FC,away
+2021-08-28,21-23,Liverpool FC,Chelsea FC,draw
+2021-08-28,21-24,Manchester City FC,Arsenal FC,home
+2021-08-28,21-25,Newcastle United FC,Southampton FC,draw
+2021-08-28,21-26,Norwich City FC,Leicester City FC,away
+2021-08-28,21-27,West Ham United FC,Crystal Palace FC,draw
+2021-08-29,21-28,Burnley FC,Leeds United FC,draw
+2021-08-29,21-29,Tottenham Hotspur FC,Watford FC,home
+2021-08-29,21-30,Wolverhampton Wanderers FC,Manchester United FC,away
+2021-09-11,21-31,Arsenal FC,Norwich City FC,home
+2021-09-11,21-32,Brentford FC,Brighton & Hove Albion FC,away
+2021-09-11,21-33,Chelsea FC,Aston Villa FC,home
+2021-09-11,21-34,Crystal Palace FC,Tottenham Hotspur FC,home
+2021-09-11,21-35,Leicester City FC,Manchester City FC,away
+2021-09-11,21-36,Manchester United FC,Newcastle United FC,home
+2021-09-11,21-37,Southampton FC,West Ham United FC,draw
+2021-09-11,21-38,Watford FC,Wolverhampton Wanderers FC,away
+2021-09-12,21-39,Leeds United FC,Liverpool FC,away
+2021-09-13,21-40,Everton FC,Burnley FC,home
+2021-09-17,21-41,Newcastle United FC,Leeds United FC,draw
+2021-09-18,21-42,Aston Villa FC,Everton FC,home
+2021-09-18,21-43,Burnley FC,Arsenal FC,away
+2021-09-18,21-44,Liverpool FC,Crystal Palace FC,home
+2021-09-18,21-45,Manchester City FC,Southampton FC,draw
+2021-09-18,21-46,Norwich City FC,Watford FC,away
+2021-09-18,21-47,Wolverhampton Wanderers FC,Brentford FC,away
+2021-09-19,21-48,Brighton & Hove Albion FC,Leicester City FC,home
+2021-09-19,21-49,Tottenham Hotspur FC,Chelsea FC,away
+2021-09-19,21-50,West Ham United FC,Manchester United FC,away
+2021-09-25,21-51,Brentford FC,Liverpool FC,draw
+2021-09-25,21-52,Chelsea FC,Manchester City FC,away
+2021-09-25,21-53,Everton FC,Norwich City FC,home
+2021-09-25,21-54,Leeds United FC,West Ham United FC,away
+2021-09-25,21-55,Leicester City FC,Burnley FC,draw
+2021-09-25,21-56,Manchester United FC,Aston Villa FC,away
+2021-09-25,21-57,Watford FC,Newcastle United FC,draw
+2021-09-26,21-58,Arsenal FC,Tottenham Hotspur FC,home
+2021-09-26,21-59,Southampton FC,Wolverhampton Wanderers FC,away
+2021-09-27,21-60,Crystal Palace FC,Brighton & Hove Albion FC,draw
+2021-10-02,21-61,Brighton & Hove Albion FC,Arsenal FC,draw
+2021-10-02,21-62,Burnley FC,Norwich City FC,draw
+2021-10-02,21-63,Chelsea FC,Southampton FC,home
+2021-10-02,21-64,Leeds United FC,Watford FC,home
+2021-10-02,21-65,Manchester United FC,Everton FC,draw
+2021-10-02,21-66,Wolverhampton Wanderers FC,Newcastle United FC,home
+2021-10-03,21-67,Crystal Palace FC,Leicester City FC,draw
+2021-10-03,21-68,Liverpool FC,Manchester City FC,draw
+2021-10-03,21-69,Tottenham Hotspur FC,Aston Villa FC,home
+2021-10-03,21-70,West Ham United FC,Brentford FC,away
+2021-10-16,21-71,Aston Villa FC,Wolverhampton Wanderers FC,away
+2021-10-16,21-72,Brentford FC,Chelsea FC,away
+2021-10-16,21-73,Leicester City FC,Manchester United FC,home
+2021-10-16,21-74,Manchester City FC,Burnley FC,home
+2021-10-16,21-75,Norwich City FC,Brighton & Hove Albion FC,draw
+2021-10-16,21-76,Southampton FC,Leeds United FC,home
+2021-10-16,21-77,Watford FC,Liverpool FC,away
+2021-10-17,21-78,Everton FC,West Ham United FC,away
+2021-10-17,21-79,Newcastle United FC,Tottenham Hotspur FC,away
+2021-10-18,21-80,Arsenal FC,Crystal Palace FC,draw
+2021-10-22,21-81,Arsenal FC,Aston Villa FC,home
+2021-10-23,21-82,Brighton & Hove Albion FC,Manchester City FC,away
+2021-10-23,21-83,Chelsea FC,Norwich City FC,home
+2021-10-23,21-84,Crystal Palace FC,Newcastle United FC,draw
+2021-10-23,21-85,Everton FC,Watford FC,away
+2021-10-23,21-86,Leeds United FC,Wolverhampton Wanderers FC,draw
+2021-10-23,21-87,Southampton FC,Burnley FC,draw
+2021-10-24,21-88,Brentford FC,Leicester City FC,away
+2021-10-24,21-89,Manchester United FC,Liverpool FC,away
+2021-10-24,21-90,West Ham United FC,Tottenham Hotspur FC,home
+2021-10-30,21-91,Burnley FC,Brentford FC,home
+2021-10-30,21-92,Leicester City FC,Arsenal FC,away
+2021-10-30,21-93,Liverpool FC,Brighton & Hove Albion FC,draw
+2021-10-30,21-94,Manchester City FC,Crystal Palace FC,away
+2021-10-30,21-95,Newcastle United FC,Chelsea FC,away
+2021-10-30,21-96,Tottenham Hotspur FC,Manchester United FC,away
+2021-10-30,21-97,Watford FC,Southampton FC,away
+2021-10-31,21-98,Aston Villa FC,West Ham United FC,away
+2021-10-31,21-99,Norwich City FC,Leeds United FC,away
+2021-11-01,21-100,Wolverhampton Wanderers FC,Everton FC,home
+2021-11-05,21-101,Southampton FC,Aston Villa FC,home
+2021-11-06,21-102,Brentford FC,Norwich City FC,away
+2021-11-06,21-103,Brighton & Hove Albion FC,Newcastle United FC,draw
+2021-11-06,21-104,Chelsea FC,Burnley FC,draw
+2021-11-06,21-105,Crystal Palace FC,Wolverhampton Wanderers FC,home
+2021-11-06,21-106,Manchester United FC,Manchester City FC,away
+2021-11-07,21-107,Arsenal FC,Watford FC,home
+2021-11-07,21-108,Everton FC,Tottenham Hotspur FC,draw
+2021-11-07,21-109,Leeds United FC,Leicester City FC,draw
+2021-11-07,21-110,West Ham United FC,Liverpool FC,home
+2021-11-20,21-111,Aston Villa FC,Brighton & Hove Albion FC,home
+2021-11-20,21-112,Burnley FC,Crystal Palace FC,draw
+2021-11-20,21-113,Leicester City FC,Chelsea FC,away
+2021-11-20,21-114,Liverpool FC,Arsenal FC,home
+2021-11-20,21-115,Newcastle United FC,Brentford FC,draw
+2021-11-20,21-116,Norwich City FC,Southampton FC,home
+2021-11-20,21-117,Watford FC,Manchester United FC,home
+2021-11-20,21-118,Wolverhampton Wanderers FC,West Ham United FC,home
+2021-11-21,21-119,Manchester City FC,Everton FC,home
+2021-11-21,21-120,Tottenham Hotspur FC,Leeds United FC,home
+2021-11-27,21-121,Arsenal FC,Newcastle United FC,home
+2021-11-27,21-122,Brighton & Hove Albion FC,Leeds United FC,draw
+2021-11-27,21-123,Crystal Palace FC,Aston Villa FC,away
+2021-11-27,21-124,Liverpool FC,Southampton FC,home
+2021-11-27,21-125,Norwich City FC,Wolverhampton Wanderers FC,draw
+2021-11-28,21-126,Brentford FC,Everton FC,home
+2021-11-28,21-127,Chelsea FC,Manchester United FC,draw
+2021-11-28,21-128,Leicester City FC,Watford FC,home
+2021-11-28,21-129,Manchester City FC,West Ham United FC,home
+2021-11-30,21-130,Leeds United FC,Crystal Palace FC,home
+2021-11-30,21-131,Newcastle United FC,Norwich City FC,draw
+2021-12-01,21-132,Aston Villa FC,Manchester City FC,away
+2021-12-01,21-133,Everton FC,Liverpool FC,away
+2021-12-01,21-134,Southampton FC,Leicester City FC,draw
+2021-12-01,21-135,Watford FC,Chelsea FC,away
+2021-12-01,21-136,West Ham United FC,Brighton & Hove Albion FC,draw
+2021-12-01,21-137,Wolverhampton Wanderers FC,Burnley FC,draw
+2021-12-02,21-138,Manchester United FC,Arsenal FC,home
+2021-12-02,21-139,Tottenham Hotspur FC,Brentford FC,home
+2021-12-04,21-140,Newcastle United FC,Burnley FC,home
+2021-12-04,21-141,Southampton FC,Brighton & Hove Albion FC,draw
+2021-12-04,21-142,Watford FC,Manchester City FC,away
+2021-12-04,21-143,West Ham United FC,Chelsea FC,home
+2021-12-04,21-144,Wolverhampton Wanderers FC,Liverpool FC,away
+2021-12-05,21-145,Aston Villa FC,Leicester City FC,home
+2021-12-05,21-146,Leeds United FC,Brentford FC,draw
+2021-12-05,21-147,Manchester United FC,Crystal Palace FC,home
+2021-12-05,21-148,Tottenham Hotspur FC,Norwich City FC,home
+2021-12-06,21-149,Everton FC,Arsenal FC,home
+2021-12-10,21-150,Brentford FC,Watford FC,home
+2021-12-11,21-151,Arsenal FC,Southampton FC,home
+2021-12-11,21-152,Chelsea FC,Leeds United FC,home
+2021-12-11,21-153,Liverpool FC,Aston Villa FC,home
+2021-12-11,21-154,Manchester City FC,Wolverhampton Wanderers FC,home
+2021-12-11,21-155,Norwich City FC,Manchester United FC,away
+2021-12-12,21-156,Burnley FC,West Ham United FC,draw
+2021-12-12,21-157,Crystal Palace FC,Everton FC,home
+2021-12-12,21-158,Leicester City FC,Newcastle United FC,home
+2021-12-14,21-159,Manchester City FC,Leeds United FC,home
+2021-12-14,21-160,Norwich City FC,Aston Villa FC,away
+2021-12-15,21-161,Arsenal FC,West Ham United FC,home
+2021-12-15,21-162,Brighton & Hove Albion FC,Wolverhampton Wanderers FC,away
+2021-12-15,21-163,Crystal Palace FC,Southampton FC,draw
+2021-12-16,21-164,Chelsea FC,Everton FC,draw
+2021-12-16,21-165,Liverpool FC,Newcastle United FC,home
+2021-12-18,21-166,Leeds United FC,Arsenal FC,away
+2021-12-19,21-167,Newcastle United FC,Manchester City FC,away
+2021-12-19,21-168,Tottenham Hotspur FC,Liverpool FC,draw
+2021-12-19,21-169,Wolverhampton Wanderers FC,Chelsea FC,draw
+2021-12-26,21-170,Aston Villa FC,Chelsea FC,away
+2021-12-26,21-171,Brighton & Hove Albion FC,Brentford FC,home
+2021-12-26,21-172,Manchester City FC,Leicester City FC,home
+2021-12-26,21-173,Norwich City FC,Arsenal FC,away
+2021-12-26,21-174,Tottenham Hotspur FC,Crystal Palace FC,home
+2021-12-26,21-175,West Ham United FC,Southampton FC,away
+2021-12-27,21-176,Newcastle United FC,Manchester United FC,draw
+2021-12-28,21-177,Crystal Palace FC,Norwich City FC,home
+2021-12-28,21-178,Leicester City FC,Liverpool FC,home
+2021-12-28,21-179,Southampton FC,Tottenham Hotspur FC,draw
+2021-12-28,21-180,Watford FC,West Ham United FC,away
+2021-12-29,21-181,Brentford FC,Manchester City FC,away
+2021-12-29,21-182,Chelsea FC,Brighton & Hove Albion FC,draw
+2021-12-30,21-183,Manchester United FC,Burnley FC,home
+2022-01-01,21-184,Arsenal FC,Manchester City FC,away
+2022-01-01,21-185,Crystal Palace FC,West Ham United FC,away
+2022-01-01,21-186,Watford FC,Tottenham Hotspur FC,away
+2022-01-02,21-187,Brentford FC,Aston Villa FC,home
+2022-01-02,21-188,Chelsea FC,Liverpool FC,draw
+2022-01-02,21-189,Everton FC,Brighton & Hove Albion FC,away
+2022-01-02,21-190,Leeds United FC,Burnley FC,home
+2022-01-03,21-191,Manchester United FC,Wolverhampton Wanderers FC,away
+2022-01-11,21-192,Southampton FC,Brentford FC,home
+2022-01-12,21-193,West Ham United FC,Norwich City FC,home
+2022-01-14,21-194,Brighton & Hove Albion FC,Crystal Palace FC,draw
+2022-01-15,21-195,Aston Villa FC,Manchester United FC,draw
+2022-01-15,21-196,Manchester City FC,Chelsea FC,home
+2022-01-15,21-197,Newcastle United FC,Watford FC,draw
+2022-01-15,21-198,Norwich City FC,Everton FC,home
+2022-01-15,21-199,Wolverhampton Wanderers FC,Southampton FC,home
+2022-01-16,21-200,Liverpool FC,Brentford FC,home
+2022-01-16,21-201,West Ham United FC,Leeds United FC,away
+2022-01-18,21-202,Brighton & Hove Albion FC,Chelsea FC,draw
+2022-01-19,21-203,Brentford FC,Manchester United FC,away
+2022-01-19,21-204,Leicester City FC,Tottenham Hotspur FC,away
+2022-01-21,21-205,Watford FC,Norwich City FC,away
+2022-01-22,21-206,Brentford FC,Wolverhampton Wanderers FC,away
+2022-01-22,21-207,Everton FC,Aston Villa FC,away
+2022-01-22,21-208,Leeds United FC,Newcastle United FC,away
+2022-01-22,21-209,Manchester United FC,West Ham United FC,home
+2022-01-22,21-210,Southampton FC,Manchester City FC,draw
+2022-01-23,21-211,Arsenal FC,Burnley FC,draw
+2022-01-23,21-212,Chelsea FC,Tottenham Hotspur FC,home
+2022-01-23,21-213,Crystal Palace FC,Liverpool FC,away
+2022-01-23,21-214,Leicester City FC,Brighton & Hove Albion FC,draw
+2022-02-05,21-215,Burnley FC,Watford FC,draw
+2022-02-08,21-216,Burnley FC,Manchester United FC,draw
+2022-02-08,21-217,Newcastle United FC,Everton FC,home
+2022-02-08,21-218,West Ham United FC,Watford FC,home
+2022-02-09,21-219,Aston Villa FC,Leeds United FC,draw
+2022-02-09,21-220,Manchester City FC,Brentford FC,home
+2022-02-09,21-221,Norwich City FC,Crystal Palace FC,draw
+2022-02-09,21-222,Tottenham Hotspur FC,Southampton FC,away
+2022-02-10,21-223,Liverpool FC,Leicester City FC,home
+2022-02-10,21-224,Wolverhampton Wanderers FC,Arsenal FC,away
+2022-02-12,21-225,Brentford FC,Crystal Palace FC,draw
+2022-02-12,21-226,Everton FC,Leeds United FC,home
+2022-02-12,21-227,Manchester United FC,Southampton FC,draw
+2022-02-12,21-228,Norwich City FC,Manchester City FC,away
+2022-02-12,21-229,Watford FC,Brighton & Hove Albion FC,away
+2022-02-13,21-230,Burnley FC,Liverpool FC,away
+2022-02-13,21-231,Leicester City FC,West Ham United FC,draw
+2022-02-13,21-232,Newcastle United FC,Aston Villa FC,home
+2022-02-13,21-233,Tottenham Hotspur FC,Wolverhampton Wanderers FC,away
+2022-02-15,21-234,Manchester United FC,Brighton & Hove Albion FC,home
+2022-02-19,21-235,Arsenal FC,Brentford FC,home
+2022-02-19,21-236,Aston Villa FC,Watford FC,away
+2022-02-19,21-237,Brighton & Hove Albion FC,Burnley FC,away
+2022-02-19,21-238,Crystal Palace FC,Chelsea FC,away
+2022-02-19,21-239,Liverpool FC,Norwich City FC,home
+2022-02-19,21-240,Manchester City FC,Tottenham Hotspur FC,away
+2022-02-19,21-241,Southampton FC,Everton FC,home
+2022-02-19,21-242,West Ham United FC,Newcastle United FC,draw
+2022-02-20,21-243,Leeds United FC,Manchester United FC,away
+2022-02-20,21-244,Wolverhampton Wanderers FC,Leicester City FC,home
+2022-02-23,21-245,Burnley FC,Tottenham Hotspur FC,home
+2022-02-23,21-246,Liverpool FC,Leeds United FC,home
+2022-02-23,21-247,Watford FC,Crystal Palace FC,away
+2022-02-24,21-248,Arsenal FC,Wolverhampton Wanderers FC,home
+2022-02-25,21-249,Southampton FC,Norwich City FC,home
+2022-02-26,21-250,Brentford FC,Newcastle United FC,away
+2022-02-26,21-251,Brighton & Hove Albion FC,Aston Villa FC,away
+2022-02-26,21-252,Crystal Palace FC,Burnley FC,draw
+2022-02-26,21-253,Everton FC,Manchester City FC,away
+2022-02-26,21-254,Leeds United FC,Tottenham Hotspur FC,away
+2022-02-26,21-255,Manchester United FC,Watford FC,draw
+2022-02-27,21-256,West Ham United FC,Wolverhampton Wanderers FC,home
+2022-03-01,21-257,Burnley FC,Leicester City FC,away
+2022-03-05,21-258,Aston Villa FC,Southampton FC,home
+2022-03-05,21-259,Burnley FC,Chelsea FC,away
+2022-03-05,21-260,Leicester City FC,Leeds United FC,home
+2022-03-05,21-261,Liverpool FC,West Ham United FC,home
+2022-03-05,21-262,Newcastle United FC,Brighton & Hove Albion FC,home
+2022-03-05,21-263,Norwich City FC,Brentford FC,away
+2022-03-05,21-264,Wolverhampton Wanderers FC,Crystal Palace FC,away
+2022-03-06,21-265,Manchester City FC,Manchester United FC,home
+2022-03-06,21-266,Watford FC,Arsenal FC,away
+2022-03-07,21-267,Tottenham Hotspur FC,Everton FC,home
+2022-03-10,21-268,Leeds United FC,Aston Villa FC,away
+2022-03-10,21-269,Norwich City FC,Chelsea FC,away
+2022-03-10,21-270,Southampton FC,Newcastle United FC,away
+2022-03-10,21-271,Wolverhampton Wanderers FC,Watford FC,home
+2022-03-12,21-272,Brentford FC,Burnley FC,home
+2022-03-12,21-273,Brighton & Hove Albion FC,Liverpool FC,away
+2022-03-12,21-274,Manchester United FC,Tottenham Hotspur FC,home
+2022-03-13,21-275,Arsenal FC,Leicester City FC,home
+2022-03-13,21-276,Chelsea FC,Newcastle United FC,home
+2022-03-13,21-277,Everton FC,Wolverhampton Wanderers FC,away
+2022-03-13,21-278,Leeds United FC,Norwich City FC,home
+2022-03-13,21-279,Southampton FC,Watford FC,away
+2022-03-13,21-280,West Ham United FC,Aston Villa FC,home
+2022-03-14,21-281,Crystal Palace FC,Manchester City FC,draw
+2022-03-16,21-282,Arsenal FC,Liverpool FC,away
+2022-03-16,21-283,Brighton & Hove Albion FC,Tottenham Hotspur FC,away
+2022-03-17,21-284,Everton FC,Newcastle United FC,home
+2022-03-18,21-285,Wolverhampton Wanderers FC,Leeds United FC,away
+2022-03-19,21-286,Aston Villa FC,Arsenal FC,away
+2022-03-20,21-287,Leicester City FC,Brentford FC,home
+2022-03-20,21-288,Tottenham Hotspur FC,West Ham United FC,home
+2022-04-02,21-289,Brighton & Hove Albion FC,Norwich City FC,draw
+2022-04-02,21-290,Burnley FC,Manchester City FC,away
+2022-04-02,21-291,Chelsea FC,Brentford FC,away
+2022-04-02,21-292,Leeds United FC,Southampton FC,draw
+2022-04-02,21-293,Liverpool FC,Watford FC,home
+2022-04-02,21-294,Manchester United FC,Leicester City FC,draw
+2022-04-02,21-295,Wolverhampton Wanderers FC,Aston Villa FC,home
+2022-04-03,21-296,Tottenham Hotspur FC,Newcastle United FC,home
+2022-04-03,21-297,West Ham United FC,Everton FC,home
+2022-04-04,21-298,Crystal Palace FC,Arsenal FC,home
+2022-04-06,21-299,Burnley FC,Everton FC,home
+2022-04-08,21-300,Newcastle United FC,Wolverhampton Wanderers FC,home
+2022-04-09,21-301,Arsenal FC,Brighton & Hove Albion FC,away
+2022-04-09,21-302,Aston Villa FC,Tottenham Hotspur FC,away
+2022-04-09,21-303,Everton FC,Manchester United FC,home
+2022-04-09,21-304,Southampton FC,Chelsea FC,away
+2022-04-09,21-305,Watford FC,Leeds United FC,away
+2022-04-10,21-306,Brentford FC,West Ham United FC,home
+2022-04-10,21-307,Leicester City FC,Crystal Palace FC,home
+2022-04-10,21-308,Manchester City FC,Liverpool FC,draw
+2022-04-10,21-309,Norwich City FC,Burnley FC,home
+2022-04-16,21-310,Manchester United FC,Norwich City FC,home
+2022-04-16,21-311,Southampton FC,Arsenal FC,home
+2022-04-16,21-312,Tottenham Hotspur FC,Brighton & Hove Albion FC,away
+2022-04-16,21-313,Watford FC,Brentford FC,away
+2022-04-17,21-314,Newcastle United FC,Leicester City FC,home
+2022-04-17,21-315,West Ham United FC,Burnley FC,draw
+2022-04-19,21-316,Liverpool FC,Manchester United FC,home
+2022-04-20,21-317,Chelsea FC,Arsenal FC,away
+2022-04-20,21-318,Everton FC,Leicester City FC,draw
+2022-04-20,21-319,Manchester City FC,Brighton & Hove Albion FC,home
+2022-04-20,21-320,Newcastle United FC,Crystal Palace FC,home
+2022-04-21,21-321,Burnley FC,Southampton FC,home
+2022-04-23,21-322,Arsenal FC,Manchester United FC,home
+2022-04-23,21-323,Brentford FC,Tottenham Hotspur FC,draw
+2022-04-23,21-324,Leicester City FC,Aston Villa FC,draw
+2022-04-23,21-325,Manchester City FC,Watford FC,home
+2022-04-23,21-326,Norwich City FC,Newcastle United FC,away
+2022-04-24,21-327,Brighton & Hove Albion FC,Southampton FC,draw
+2022-04-24,21-328,Burnley FC,Wolverhampton Wanderers FC,home
+2022-04-24,21-329,Chelsea FC,West Ham United FC,home
+2022-04-24,21-330,Liverpool FC,Everton FC,home
+2022-04-25,21-331,Crystal Palace FC,Leeds United FC,draw
+2022-04-28,21-332,Manchester United FC,Chelsea FC,draw
+2022-04-30,21-333,Aston Villa FC,Norwich City FC,home
+2022-04-30,21-334,Leeds United FC,Manchester City FC,away
+2022-04-30,21-335,Newcastle United FC,Liverpool FC,away
+2022-04-30,21-336,Southampton FC,Crystal Palace FC,away
+2022-04-30,21-337,Watford FC,Burnley FC,away
+2022-04-30,21-338,Wolverhampton Wanderers FC,Brighton & Hove Albion FC,away
+2022-05-01,21-339,Everton FC,Chelsea FC,home
+2022-05-01,21-340,Tottenham Hotspur FC,Leicester City FC,home
+2022-05-01,21-341,West Ham United FC,Arsenal FC,away
+2022-05-02,21-342,Manchester United FC,Brentford FC,home
+2022-05-07,21-343,Brentford FC,Southampton FC,home
+2022-05-07,21-344,Brighton & Hove Albion FC,Manchester United FC,home
+2022-05-07,21-345,Burnley FC,Aston Villa FC,away
+2022-05-07,21-346,Chelsea FC,Wolverhampton Wanderers FC,draw
+2022-05-07,21-347,Crystal Palace FC,Watford FC,home
+2022-05-07,21-348,Liverpool FC,Tottenham Hotspur FC,draw
+2022-05-08,21-349,Arsenal FC,Leeds United FC,home
+2022-05-08,21-350,Leicester City FC,Everton FC,away
+2022-05-08,21-351,Manchester City FC,Newcastle United FC,home
+2022-05-08,21-352,Norwich City FC,West Ham United FC,away
+2022-05-10,21-353,Aston Villa FC,Liverpool FC,away
+2022-05-11,21-354,Leeds United FC,Chelsea FC,away
+2022-05-11,21-355,Leicester City FC,Norwich City FC,home
+2022-05-11,21-356,Watford FC,Everton FC,draw
+2022-05-11,21-357,Wolverhampton Wanderers FC,Manchester City FC,away
+2022-05-12,21-358,Tottenham Hotspur FC,Arsenal FC,home
+2022-05-15,21-359,Aston Villa FC,Crystal Palace FC,draw
+2022-05-15,21-360,Everton FC,Brentford FC,away
+2022-05-15,21-361,Leeds United FC,Brighton & Hove Albion FC,draw
+2022-05-15,21-362,Tottenham Hotspur FC,Burnley FC,home
+2022-05-15,21-363,Watford FC,Leicester City FC,away
+2022-05-15,21-364,West Ham United FC,Manchester City FC,draw
+2022-05-15,21-365,Wolverhampton Wanderers FC,Norwich City FC,draw
+2022-05-16,21-366,Newcastle United FC,Arsenal FC,home
+2022-05-17,21-367,Southampton FC,Liverpool FC,away
+2022-05-19,21-368,Aston Villa FC,Burnley FC,draw
+2022-05-19,21-369,Chelsea FC,Leicester City FC,draw
+2022-05-19,21-370,Everton FC,Crystal Palace FC,home
+2022-05-22,21-371,Arsenal FC,Everton FC,home
+2022-05-22,21-372,Brentford FC,Leeds United FC,away
+2022-05-22,21-373,Brighton & Hove Albion FC,West Ham United FC,home
+2022-05-22,21-374,Burnley FC,Newcastle United FC,away
+2022-05-22,21-375,Chelsea FC,Watford FC,home
+2022-05-22,21-376,Crystal Palace FC,Manchester United FC,home
+2022-05-22,21-377,Leicester City FC,Southampton FC,home
+2022-05-22,21-378,Liverpool FC,Wolverhampton Wanderers FC,home
+2022-05-22,21-379,Manchester City FC,Aston Villa FC,home
+2022-05-22,21-380,Norwich City FC,Tottenham Hotspur FC,away
+2022-08-05,22-1,Crystal Palace FC,Arsenal FC,away
+2022-08-06,22-2,AFC Bournemouth,Aston Villa FC,home
+2022-08-06,22-3,Everton FC,Chelsea FC,away
+2022-08-06,22-4,Fulham FC,Liverpool FC,draw
+2022-08-06,22-5,Leeds United FC,Wolverhampton Wanderers FC,home
+2022-08-06,22-6,Newcastle United FC,Nottingham Forest FC,home
+2022-08-06,22-7,Tottenham Hotspur FC,Southampton FC,home
+2022-08-07,22-8,Leicester City FC,Brentford FC,draw
+2022-08-07,22-9,Manchester United FC,Brighton & Hove Albion FC,away
+2022-08-07,22-10,West Ham United FC,Manchester City FC,away
+2022-08-13,22-11,Arsenal FC,Leicester City FC,home
+2022-08-13,22-12,Aston Villa FC,Everton FC,home
+2022-08-13,22-13,Brentford FC,Manchester United FC,home
+2022-08-13,22-14,Brighton & Hove Albion FC,Newcastle United FC,draw
+2022-08-13,22-15,Manchester City FC,AFC Bournemouth,home
+2022-08-13,22-16,Southampton FC,Leeds United FC,draw
+2022-08-13,22-17,Wolverhampton Wanderers FC,Fulham FC,draw
+2022-08-14,22-18,Chelsea FC,Tottenham Hotspur FC,draw
+2022-08-14,22-19,Nottingham Forest FC,West Ham United FC,home
+2022-08-15,22-20,Liverpool FC,Crystal Palace FC,draw
+2022-08-20,22-21,AFC Bournemouth,Arsenal FC,away
+2022-08-20,22-22,Crystal Palace FC,Aston Villa FC,home
+2022-08-20,22-23,Everton FC,Nottingham Forest FC,draw
+2022-08-20,22-24,Fulham FC,Brentford FC,home
+2022-08-20,22-25,Leicester City FC,Southampton FC,away
+2022-08-20,22-26,Tottenham Hotspur FC,Wolverhampton Wanderers FC,home
+2022-08-21,22-27,Leeds United FC,Chelsea FC,home
+2022-08-21,22-28,Newcastle United FC,Manchester City FC,draw
+2022-08-21,22-29,West Ham United FC,Brighton & Hove Albion FC,away
+2022-08-22,22-30,Manchester United FC,Liverpool FC,home
+2022-08-27,22-31,Arsenal FC,Fulham FC,home
+2022-08-27,22-32,Brentford FC,Everton FC,draw
+2022-08-27,22-33,Brighton & Hove Albion FC,Leeds United FC,home
+2022-08-27,22-34,Chelsea FC,Leicester City FC,home
+2022-08-27,22-35,Liverpool FC,AFC Bournemouth,home
+2022-08-27,22-36,Manchester City FC,Crystal Palace FC,home
+2022-08-27,22-37,Southampton FC,Manchester United FC,away
+2022-08-28,22-38,Aston Villa FC,West Ham United FC,away
+2022-08-28,22-39,Nottingham Forest FC,Tottenham Hotspur FC,away
+2022-08-28,22-40,Wolverhampton Wanderers FC,Newcastle United FC,draw
+2022-08-30,22-41,Crystal Palace FC,Brentford FC,draw
+2022-08-30,22-42,Fulham FC,Brighton & Hove Albion FC,home
+2022-08-30,22-43,Leeds United FC,Everton FC,draw
+2022-08-30,22-44,Southampton FC,Chelsea FC,home
+2022-08-31,22-45,AFC Bournemouth,Wolverhampton Wanderers FC,draw
+2022-08-31,22-46,Arsenal FC,Aston Villa FC,home
+2022-08-31,22-47,Liverpool FC,Newcastle United FC,home
+2022-08-31,22-48,Manchester City FC,Nottingham Forest FC,home
+2022-08-31,22-49,West Ham United FC,Tottenham Hotspur FC,draw
+2022-09-01,22-50,Leicester City FC,Manchester United FC,away
+2022-09-03,22-51,Aston Villa FC,Manchester City FC,draw
+2022-09-03,22-52,Brentford FC,Leeds United FC,home
+2022-09-03,22-53,Chelsea FC,West Ham United FC,home
+2022-09-03,22-54,Everton FC,Liverpool FC,draw
+2022-09-03,22-55,Newcastle United FC,Crystal Palace FC,draw
+2022-09-03,22-56,Nottingham Forest FC,AFC Bournemouth,away
+2022-09-03,22-57,Tottenham Hotspur FC,Fulham FC,home
+2022-09-03,22-58,Wolverhampton Wanderers FC,Southampton FC,home
+2022-09-04,22-59,Brighton & Hove Albion FC,Leicester City FC,home
+2022-09-04,22-60,Manchester United FC,Arsenal FC,home
+2022-09-16,22-61,Aston Villa FC,Southampton FC,home
+2022-09-16,22-62,Nottingham Forest FC,Fulham FC,away
+2022-09-17,22-63,Newcastle United FC,AFC Bournemouth,draw
+2022-09-17,22-64,Tottenham Hotspur FC,Leicester City FC,home
+2022-09-17,22-65,Wolverhampton Wanderers FC,Manchester City FC,away
+2022-09-18,22-66,Brentford FC,Arsenal FC,away
+2022-09-18,22-67,Everton FC,West Ham United FC,home
+2022-10-01,22-68,AFC Bournemouth,Brentford FC,draw
+2022-10-01,22-69,Arsenal FC,Tottenham Hotspur FC,home
+2022-10-01,22-70,Crystal Palace FC,Chelsea FC,away
+2022-10-01,22-71,Fulham FC,Newcastle United FC,away
+2022-10-01,22-72,Liverpool FC,Brighton & Hove Albion FC,draw
+2022-10-01,22-73,Southampton FC,Everton FC,away
+2022-10-01,22-74,West Ham United FC,Wolverhampton Wanderers FC,home
+2022-10-02,22-75,Leeds United FC,Aston Villa FC,draw
+2022-10-02,22-76,Manchester City FC,Manchester United FC,home
+2022-10-03,22-77,Leicester City FC,Nottingham Forest FC,home
+2022-10-08,22-78,AFC Bournemouth,Leicester City FC,home
+2022-10-08,22-79,Brighton & Hove Albion FC,Tottenham Hotspur FC,away
+2022-10-08,22-80,Chelsea FC,Wolverhampton Wanderers FC,home
+2022-10-08,22-81,Manchester City FC,Southampton FC,home
+2022-10-08,22-82,Newcastle United FC,Brentford FC,home
+2022-10-09,22-83,Arsenal FC,Liverpool FC,home
+2022-10-09,22-84,Crystal Palace FC,Leeds United FC,home
+2022-10-09,22-85,Everton FC,Manchester United FC,away
+2022-10-09,22-86,West Ham United FC,Fulham FC,home
+2022-10-10,22-87,Nottingham Forest FC,Aston Villa FC,draw
+2022-10-14,22-88,Brentford FC,Brighton & Hove Albion FC,home
+2022-10-15,22-89,Fulham FC,AFC Bournemouth,draw
+2022-10-15,22-90,Leicester City FC,Crystal Palace FC,draw
+2022-10-15,22-91,Tottenham Hotspur FC,Everton FC,home
+2022-10-15,22-92,Wolverhampton Wanderers FC,Nottingham Forest FC,home
+2022-10-16,22-93,Aston Villa FC,Chelsea FC,away
+2022-10-16,22-94,Leeds United FC,Arsenal FC,away
+2022-10-16,22-95,Liverpool FC,Manchester City FC,home
+2022-10-16,22-96,Manchester United FC,Newcastle United FC,draw
+2022-10-16,22-97,Southampton FC,West Ham United FC,draw
+2022-10-18,22-98,Brighton & Hove Albion FC,Nottingham Forest FC,draw
+2022-10-18,22-99,Crystal Palace FC,Wolverhampton Wanderers FC,home
+2022-10-19,22-100,AFC Bournemouth,Southampton FC,away
+2022-10-19,22-101,Brentford FC,Chelsea FC,draw
+2022-10-19,22-102,Liverpool FC,West Ham United FC,home
+2022-10-19,22-103,Manchester United FC,Tottenham Hotspur FC,home
+2022-10-19,22-104,Newcastle United FC,Everton FC,home
+2022-10-20,22-105,Fulham FC,Aston Villa FC,home
+2022-10-20,22-106,Leicester City FC,Leeds United FC,home
+2022-10-22,22-107,Chelsea FC,Manchester United FC,draw
+2022-10-22,22-108,Everton FC,Crystal Palace FC,home
+2022-10-22,22-109,Manchester City FC,Brighton & Hove Albion FC,home
+2022-10-22,22-110,Nottingham Forest FC,Liverpool FC,home
+2022-10-23,22-111,Aston Villa FC,Brentford FC,home
+2022-10-23,22-112,Leeds United FC,Fulham FC,away
+2022-10-23,22-113,Southampton FC,Arsenal FC,draw
+2022-10-23,22-114,Tottenham Hotspur FC,Newcastle United FC,away
+2022-10-23,22-115,Wolverhampton Wanderers FC,Leicester City FC,away
+2022-10-24,22-116,West Ham United FC,AFC Bournemouth,home
+2022-10-29,22-117,AFC Bournemouth,Tottenham Hotspur FC,away
+2022-10-29,22-118,Brentford FC,Wolverhampton Wanderers FC,draw
+2022-10-29,22-119,Brighton & Hove Albion FC,Chelsea FC,home
+2022-10-29,22-120,Crystal Palace FC,Southampton FC,home
+2022-10-29,22-121,Fulham FC,Everton FC,draw
+2022-10-29,22-122,Leicester City FC,Manchester City FC,away
+2022-10-29,22-123,Liverpool FC,Leeds United FC,away
+2022-10-29,22-124,Newcastle United FC,Aston Villa FC,home
+2022-10-30,22-125,Arsenal FC,Nottingham Forest FC,home
+2022-10-30,22-126,Manchester United FC,West Ham United FC,home
+2022-11-05,22-127,Everton FC,Leicester City FC,away
+2022-11-05,22-128,Leeds United FC,AFC Bournemouth,home
+2022-11-05,22-129,Manchester City FC,Fulham FC,home
+2022-11-05,22-130,Nottingham Forest FC,Brentford FC,draw
+2022-11-05,22-131,Wolverhampton Wanderers FC,Brighton & Hove Albion FC,away
+2022-11-06,22-132,Aston Villa FC,Manchester United FC,home
+2022-11-06,22-133,Chelsea FC,Arsenal FC,away
+2022-11-06,22-134,Southampton FC,Newcastle United FC,away
+2022-11-06,22-135,Tottenham Hotspur FC,Liverpool FC,away
+2022-11-06,22-136,West Ham United FC,Crystal Palace FC,away
+2022-11-12,22-137,AFC Bournemouth,Everton FC,home
+2022-11-12,22-138,Liverpool FC,Southampton FC,home
+2022-11-12,22-139,Manchester City FC,Brentford FC,away
+2022-11-12,22-140,Newcastle United FC,Chelsea FC,home
+2022-11-12,22-141,Nottingham Forest FC,Crystal Palace FC,home
+2022-11-12,22-142,Tottenham Hotspur FC,Leeds United FC,home
+2022-11-12,22-143,West Ham United FC,Leicester City FC,away
+2022-11-12,22-144,Wolverhampton Wanderers FC,Arsenal FC,away
+2022-11-13,22-145,Brighton & Hove Albion FC,Aston Villa FC,away
+2022-11-13,22-146,Fulham FC,Manchester United FC,away
+2022-12-26,22-147,Arsenal FC,West Ham United FC,home
+2022-12-26,22-148,Aston Villa FC,Liverpool FC,away
+2022-12-26,22-149,Brentford FC,Tottenham Hotspur FC,draw
+2022-12-26,22-150,Crystal Palace FC,Fulham FC,away
+2022-12-26,22-151,Everton FC,Wolverhampton Wanderers FC,away
+2022-12-26,22-152,Leicester City FC,Newcastle United FC,away
+2022-12-26,22-153,Southampton FC,Brighton & Hove Albion FC,away
+2022-12-27,22-154,Chelsea FC,AFC Bournemouth,home
+2022-12-27,22-155,Manchester United FC,Nottingham Forest FC,home
+2022-12-28,22-156,Leeds United FC,Manchester City FC,away
+2022-12-30,22-157,Liverpool FC,Leicester City FC,home
+2022-12-30,22-158,West Ham United FC,Brentford FC,away
+2022-12-31,22-159,AFC Bournemouth,Crystal Palace FC,away
+2022-12-31,22-160,Brighton & Hove Albion FC,Arsenal FC,away
+2022-12-31,22-161,Fulham FC,Southampton FC,home
+2022-12-31,22-162,Manchester City FC,Everton FC,draw
+2022-12-31,22-163,Newcastle United FC,Leeds United FC,draw
+2022-12-31,22-164,Wolverhampton Wanderers FC,Manchester United FC,away
+2023-01-01,22-165,Nottingham Forest FC,Chelsea FC,draw
+2023-01-01,22-166,Tottenham Hotspur FC,Aston Villa FC,away
+2023-01-02,22-167,Brentford FC,Liverpool FC,home
+2023-01-03,22-168,Arsenal FC,Newcastle United FC,draw
+2023-01-03,22-169,Everton FC,Brighton & Hove Albion FC,away
+2023-01-03,22-170,Leicester City FC,Fulham FC,away
+2023-01-03,22-171,Manchester United FC,AFC Bournemouth,home
+2023-01-04,22-172,Aston Villa FC,Wolverhampton Wanderers FC,draw
+2023-01-04,22-173,Crystal Palace FC,Tottenham Hotspur FC,away
+2023-01-04,22-174,Leeds United FC,West Ham United FC,draw
+2023-01-04,22-175,Southampton FC,Nottingham Forest FC,away
+2023-01-05,22-176,Chelsea FC,Manchester City FC,away
+2023-01-12,22-177,Fulham FC,Chelsea FC,home
+2023-01-13,22-178,Aston Villa FC,Leeds United FC,home
+2023-01-14,22-179,Brentford FC,AFC Bournemouth,home
+2023-01-14,22-180,Brighton & Hove Albion FC,Liverpool FC,home
+2023-01-14,22-181,Everton FC,Southampton FC,away
+2023-01-14,22-182,Manchester United FC,Manchester City FC,home
+2023-01-14,22-183,Nottingham Forest FC,Leicester City FC,home
+2023-01-14,22-184,Wolverhampton Wanderers FC,West Ham United FC,home
+2023-01-15,22-185,Chelsea FC,Crystal Palace FC,home
+2023-01-15,22-186,Newcastle United FC,Fulham FC,home
+2023-01-15,22-187,Tottenham Hotspur FC,Arsenal FC,away
+2023-01-18,22-188,Crystal Palace FC,Manchester United FC,draw
+2023-01-19,22-189,Manchester City FC,Tottenham Hotspur FC,home
+2023-01-21,22-190,AFC Bournemouth,Nottingham Forest FC,draw
+2023-01-21,22-191,Crystal Palace FC,Newcastle United FC,draw
+2023-01-21,22-192,Leicester City FC,Brighton & Hove Albion FC,draw
+2023-01-21,22-193,Liverpool FC,Chelsea FC,draw
+2023-01-21,22-194,Southampton FC,Aston Villa FC,away
+2023-01-21,22-195,West Ham United FC,Everton FC,home
+2023-01-22,22-196,Arsenal FC,Manchester United FC,home
+2023-01-22,22-197,Leeds United FC,Brentford FC,draw
+2023-01-22,22-198,Manchester City FC,Wolverhampton Wanderers FC,home
+2023-01-23,22-199,Fulham FC,Tottenham Hotspur FC,away
+2023-02-03,22-200,Chelsea FC,Fulham FC,draw
+2023-02-04,22-201,Aston Villa FC,Leicester City FC,away
+2023-02-04,22-202,Brentford FC,Southampton FC,home
+2023-02-04,22-203,Brighton & Hove Albion FC,AFC Bournemouth,home
+2023-02-04,22-204,Everton FC,Arsenal FC,home
+2023-02-04,22-205,Manchester United FC,Crystal Palace FC,home
+2023-02-04,22-206,Newcastle United FC,West Ham United FC,draw
+2023-02-04,22-207,Wolverhampton Wanderers FC,Liverpool FC,home
+2023-02-05,22-208,Nottingham Forest FC,Leeds United FC,home
+2023-02-05,22-209,Tottenham Hotspur FC,Manchester City FC,home
+2023-02-08,22-210,Manchester United FC,Leeds United FC,draw
+2023-02-11,22-211,AFC Bournemouth,Newcastle United FC,draw
+2023-02-11,22-212,Arsenal FC,Brentford FC,draw
+2023-02-11,22-213,Crystal Palace FC,Brighton & Hove Albion FC,draw
+2023-02-11,22-214,Fulham FC,Nottingham Forest FC,home
+2023-02-11,22-215,Leicester City FC,Tottenham Hotspur FC,home
+2023-02-11,22-216,Southampton FC,Wolverhampton Wanderers FC,away
+2023-02-11,22-217,West Ham United FC,Chelsea FC,draw
+2023-02-12,22-218,Leeds United FC,Manchester United FC,away
+2023-02-12,22-219,Manchester City FC,Aston Villa FC,home
+2023-02-13,22-220,Liverpool FC,Everton FC,home
+2023-02-15,22-221,Arsenal FC,Manchester City FC,away
+2023-02-18,22-222,Aston Villa FC,Arsenal FC,away
+2023-02-18,22-223,Brentford FC,Crystal Palace FC,draw
+2023-02-18,22-224,Brighton & Hove Albion FC,Fulham FC,away
+2023-02-18,22-225,Chelsea FC,Southampton FC,away
+2023-02-18,22-226,Everton FC,Leeds United FC,home
+2023-02-18,22-227,Newcastle United FC,Liverpool FC,away
+2023-02-18,22-228,Nottingham Forest FC,Manchester City FC,draw
+2023-02-18,22-229,Wolverhampton Wanderers FC,AFC Bournemouth,away
+2023-02-19,22-230,Manchester United FC,Leicester City FC,home
+2023-02-19,22-231,Tottenham Hotspur FC,West Ham United FC,home
+2023-02-24,22-232,Fulham FC,Wolverhampton Wanderers FC,draw
+2023-02-25,22-233,AFC Bournemouth,Manchester City FC,away
+2023-02-25,22-234,Crystal Palace FC,Liverpool FC,draw
+2023-02-25,22-235,Everton FC,Aston Villa FC,away
+2023-02-25,22-236,Leeds United FC,Southampton FC,home
+2023-02-25,22-237,Leicester City FC,Arsenal FC,away
+2023-02-25,22-238,West Ham United FC,Nottingham Forest FC,home
+2023-02-26,22-239,Tottenham Hotspur FC,Chelsea FC,home
+2023-03-01,22-240,Arsenal FC,Everton FC,home
+2023-03-01,22-241,Liverpool FC,Wolverhampton Wanderers FC,home
+2023-03-04,22-242,Arsenal FC,AFC Bournemouth,home
+2023-03-04,22-243,Aston Villa FC,Crystal Palace FC,home
+2023-03-04,22-244,Brighton & Hove Albion FC,West Ham United FC,home
+2023-03-04,22-245,Chelsea FC,Leeds United FC,home
+2023-03-04,22-246,Manchester City FC,Newcastle United FC,home
+2023-03-04,22-247,Southampton FC,Leicester City FC,home
+2023-03-04,22-248,Wolverhampton Wanderers FC,Tottenham Hotspur FC,home
+2023-03-05,22-249,Liverpool FC,Manchester United FC,home
+2023-03-05,22-250,Nottingham Forest FC,Everton FC,draw
+2023-03-06,22-251,Brentford FC,Fulham FC,home
+2023-03-11,22-252,AFC Bournemouth,Liverpool FC,home
+2023-03-11,22-253,Crystal Palace FC,Manchester City FC,away
+2023-03-11,22-254,Everton FC,Brentford FC,home
+2023-03-11,22-255,Leeds United FC,Brighton & Hove Albion FC,draw
+2023-03-11,22-256,Leicester City FC,Chelsea FC,away
+2023-03-11,22-257,Tottenham Hotspur FC,Nottingham Forest FC,home
+2023-03-12,22-258,Fulham FC,Arsenal FC,away
+2023-03-12,22-259,Manchester United FC,Southampton FC,draw
+2023-03-12,22-260,Newcastle United FC,Wolverhampton Wanderers FC,home
+2023-03-12,22-261,West Ham United FC,Aston Villa FC,draw
+2023-03-15,22-262,Brighton & Hove Albion FC,Crystal Palace FC,home
+2023-03-15,22-263,Southampton FC,Brentford FC,away
+2023-03-17,22-264,Nottingham Forest FC,Newcastle United FC,away
+2023-03-18,22-265,Aston Villa FC,AFC Bournemouth,home
+2023-03-18,22-266,Brentford FC,Leicester City FC,draw
+2023-03-18,22-267,Chelsea FC,Everton FC,draw
+2023-03-18,22-268,Southampton FC,Tottenham Hotspur FC,draw
+2023-03-18,22-269,Wolverhampton Wanderers FC,Leeds United FC,away
+2023-03-19,22-270,Arsenal FC,Crystal Palace FC,home
+2023-04-01,22-271,AFC Bournemouth,Fulham FC,home
+2023-04-01,22-272,Arsenal FC,Leeds United FC,home
+2023-04-01,22-273,Brighton & Hove Albion FC,Brentford FC,draw
+2023-04-01,22-274,Chelsea FC,Aston Villa FC,away
+2023-04-01,22-275,Crystal Palace FC,Leicester City FC,home
+2023-04-01,22-276,Manchester City FC,Liverpool FC,home
+2023-04-01,22-277,Nottingham Forest FC,Wolverhampton Wanderers FC,draw
+2023-04-02,22-278,Newcastle United FC,Manchester United FC,home
+2023-04-02,22-279,West Ham United FC,Southampton FC,home
+2023-04-03,22-280,Everton FC,Tottenham Hotspur FC,draw
+2023-04-04,22-281,AFC Bournemouth,Brighton & Hove Albion FC,away
+2023-04-04,22-282,Chelsea FC,Liverpool FC,draw
+2023-04-04,22-283,Leeds United FC,Nottingham Forest FC,home
+2023-04-04,22-284,Leicester City FC,Aston Villa FC,away
+2023-04-05,22-285,Manchester United FC,Brentford FC,home
+2023-04-05,22-286,West Ham United FC,Newcastle United FC,away
+2023-04-08,22-287,Aston Villa FC,Nottingham Forest FC,home
+2023-04-08,22-288,Brentford FC,Newcastle United FC,away
+2023-04-08,22-289,Fulham FC,West Ham United FC,away
+2023-04-08,22-290,Leicester City FC,AFC Bournemouth,away
+2023-04-08,22-291,Manchester United FC,Everton FC,home
+2023-04-08,22-292,Southampton FC,Manchester City FC,away
+2023-04-08,22-293,Tottenham Hotspur FC,Brighton & Hove Albion FC,home
+2023-04-08,22-294,Wolverhampton Wanderers FC,Chelsea FC,home
+2023-04-09,22-295,Leeds United FC,Crystal Palace FC,away
+2023-04-09,22-296,Liverpool FC,Arsenal FC,draw
+2023-04-15,22-297,Aston Villa FC,Newcastle United FC,home
+2023-04-15,22-298,Chelsea FC,Brighton & Hove Albion FC,away
+2023-04-15,22-299,Everton FC,Fulham FC,away
+2023-04-15,22-300,Manchester City FC,Leicester City FC,home
+2023-04-15,22-301,Southampton FC,Crystal Palace FC,away
+2023-04-15,22-302,Tottenham Hotspur FC,AFC Bournemouth,away
+2023-04-15,22-303,Wolverhampton Wanderers FC,Brentford FC,home
+2023-04-16,22-304,Nottingham Forest FC,Manchester United FC,away
+2023-04-16,22-305,West Ham United FC,Arsenal FC,draw
+2023-04-17,22-306,Leeds United FC,Liverpool FC,away
+2023-04-21,22-307,Arsenal FC,Southampton FC,draw
+2023-04-22,22-308,Brentford FC,Aston Villa FC,draw
+2023-04-22,22-309,Crystal Palace FC,Everton FC,draw
+2023-04-22,22-310,Fulham FC,Leeds United FC,home
+2023-04-22,22-311,Leicester City FC,Wolverhampton Wanderers FC,home
+2023-04-22,22-312,Liverpool FC,Nottingham Forest FC,home
+2023-04-23,22-313,AFC Bournemouth,West Ham United FC,away
+2023-04-23,22-314,Newcastle United FC,Tottenham Hotspur FC,home
+2023-04-25,22-315,Aston Villa FC,Fulham FC,home
+2023-04-25,22-316,Leeds United FC,Leicester City FC,draw
+2023-04-25,22-317,Wolverhampton Wanderers FC,Crystal Palace FC,home
+2023-04-26,22-318,Chelsea FC,Brentford FC,away
+2023-04-26,22-319,Manchester City FC,Arsenal FC,home
+2023-04-26,22-320,Nottingham Forest FC,Brighton & Hove Albion FC,home
+2023-04-26,22-321,West Ham United FC,Liverpool FC,away
+2023-04-27,22-322,Everton FC,Newcastle United FC,away
+2023-04-27,22-323,Southampton FC,AFC Bournemouth,away
+2023-04-27,22-324,Tottenham Hotspur FC,Manchester United FC,draw
+2023-04-29,22-325,Brentford FC,Nottingham Forest FC,home
+2023-04-29,22-326,Brighton & Hove Albion FC,Wolverhampton Wanderers FC,home
+2023-04-29,22-327,Crystal Palace FC,West Ham United FC,home
+2023-04-30,22-328,AFC Bournemouth,Leeds United FC,home
+2023-04-30,22-329,Fulham FC,Manchester City FC,away
+2023-04-30,22-330,Liverpool FC,Tottenham Hotspur FC,home
+2023-04-30,22-331,Manchester United FC,Aston Villa FC,home
+2023-04-30,22-332,Newcastle United FC,Southampton FC,home
+2023-05-01,22-333,Leicester City FC,Everton FC,draw
+2023-05-02,22-334,Arsenal FC,Chelsea FC,home
+2023-05-03,22-335,Liverpool FC,Fulham FC,home
+2023-05-03,22-336,Manchester City FC,West Ham United FC,home
+2023-05-04,22-337,Brighton & Hove Albion FC,Manchester United FC,home
+2023-05-06,22-338,AFC Bournemouth,Chelsea FC,away
+2023-05-06,22-339,Liverpool FC,Brentford FC,home
+2023-05-06,22-340,Manchester City FC,Leeds United FC,home
+2023-05-06,22-341,Tottenham Hotspur FC,Crystal Palace FC,home
+2023-05-06,22-342,Wolverhampton Wanderers FC,Aston Villa FC,home
+2023-05-07,22-343,Newcastle United FC,Arsenal FC,away
+2023-05-07,22-344,West Ham United FC,Manchester United FC,home
+2023-05-08,22-345,Brighton & Hove Albion FC,Everton FC,away
+2023-05-08,22-346,Fulham FC,Leicester City FC,home
+2023-05-08,22-347,Nottingham Forest FC,Southampton FC,home
+2023-05-13,22-348,Aston Villa FC,Tottenham Hotspur FC,home
+2023-05-13,22-349,Chelsea FC,Nottingham Forest FC,draw
+2023-05-13,22-350,Crystal Palace FC,AFC Bournemouth,home
+2023-05-13,22-351,Leeds United FC,Newcastle United FC,draw
+2023-05-13,22-352,Manchester United FC,Wolverhampton Wanderers FC,home
+2023-05-13,22-353,Southampton FC,Fulham FC,away
+2023-05-14,22-354,Arsenal FC,Brighton & Hove Albion FC,away
+2023-05-14,22-355,Brentford FC,West Ham United FC,home
+2023-05-14,22-356,Everton FC,Manchester City FC,away
+2023-05-15,22-357,Leicester City FC,Liverpool FC,away
+2023-05-18,22-358,Newcastle United FC,Brighton & Hove Albion FC,home
+2023-05-20,22-359,AFC Bournemouth,Manchester United FC,away
+2023-05-20,22-360,Fulham FC,Crystal Palace FC,draw
+2023-05-20,22-361,Liverpool FC,Aston Villa FC,draw
+2023-05-20,22-362,Nottingham Forest FC,Arsenal FC,home
+2023-05-20,22-363,Tottenham Hotspur FC,Brentford FC,away
+2023-05-20,22-364,Wolverhampton Wanderers FC,Everton FC,draw
+2023-05-21,22-365,Brighton & Hove Albion FC,Southampton FC,home
+2023-05-21,22-366,Manchester City FC,Chelsea FC,home
+2023-05-21,22-367,West Ham United FC,Leeds United FC,home
+2023-05-22,22-368,Newcastle United FC,Leicester City FC,draw
+2023-05-24,22-369,Brighton & Hove Albion FC,Manchester City FC,draw
+2023-05-25,22-370,Manchester United FC,Chelsea FC,home
+2023-05-28,22-371,Arsenal FC,Wolverhampton Wanderers FC,home
+2023-05-28,22-372,Aston Villa FC,Brighton & Hove Albion FC,home
+2023-05-28,22-373,Brentford FC,Manchester City FC,home
+2023-05-28,22-374,Chelsea FC,Newcastle United FC,draw
+2023-05-28,22-375,Crystal Palace FC,Nottingham Forest FC,draw
+2023-05-28,22-376,Everton FC,AFC Bournemouth,home
+2023-05-28,22-377,Leeds United FC,Tottenham Hotspur FC,away
+2023-05-28,22-378,Leicester City FC,West Ham United FC,home
+2023-05-28,22-379,Manchester United FC,Fulham FC,home
+2023-05-28,22-380,Southampton FC,Liverpool FC,draw
+2023-08-11,23-1,Burnley FC,Manchester City FC,away
+2023-08-12,23-2,AFC Bournemouth,West Ham United FC,draw
+2023-08-12,23-3,Arsenal FC,Nottingham Forest FC,home
+2023-08-12,23-4,Brighton & Hove Albion FC,Luton Town FC,home
+2023-08-12,23-5,Everton FC,Fulham FC,away
+2023-08-12,23-6,Newcastle United FC,Aston Villa FC,home
+2023-08-12,23-7,Sheffield United FC,Crystal Palace FC,away
+2023-08-13,23-8,Brentford FC,Tottenham Hotspur FC,draw
+2023-08-13,23-9,Chelsea FC,Liverpool FC,draw
+2023-08-14,23-10,Manchester United FC,Wolverhampton Wanderers FC,home
+2023-08-18,23-11,Nottingham Forest FC,Sheffield United FC,home
+2023-08-19,23-12,Fulham FC,Brentford FC,away
+2023-08-19,23-13,Liverpool FC,AFC Bournemouth,home
+2023-08-19,23-14,Manchester City FC,Newcastle United FC,home
+2023-08-19,23-15,Tottenham Hotspur FC,Manchester United FC,home
+2023-08-19,23-16,Wolverhampton Wanderers FC,Brighton & Hove Albion FC,away
+2023-08-20,23-17,Aston Villa FC,Everton FC,home
+2023-08-20,23-18,West Ham United FC,Chelsea FC,home
+2023-08-21,23-19,Crystal Palace FC,Arsenal FC,away
+2023-08-25,23-20,Chelsea FC,Luton Town FC,home
+2023-08-26,23-21,AFC Bournemouth,Tottenham Hotspur FC,away
+2023-08-26,23-22,Arsenal FC,Fulham FC,draw
+2023-08-26,23-23,Brentford FC,Crystal Palace FC,draw
+2023-08-26,23-24,Brighton & Hove Albion FC,West Ham United FC,away
+2023-08-26,23-25,Everton FC,Wolverhampton Wanderers FC,away
+2023-08-26,23-26,Manchester United FC,Nottingham Forest FC,home
+2023-08-27,23-27,Burnley FC,Aston Villa FC,away
+2023-08-27,23-28,Newcastle United FC,Liverpool FC,away
+2023-08-27,23-29,Sheffield United FC,Manchester City FC,away
+2023-09-01,23-30,Luton Town FC,West Ham United FC,away
+2023-09-02,23-31,Brentford FC,AFC Bournemouth,draw
+2023-09-02,23-32,Brighton & Hove Albion FC,Newcastle United FC,home
+2023-09-02,23-33,Burnley FC,Tottenham Hotspur FC,away
+2023-09-02,23-34,Chelsea FC,Nottingham Forest FC,away
+2023-09-02,23-35,Manchester City FC,Fulham FC,home
+2023-09-02,23-36,Sheffield United FC,Everton FC,draw
+2023-09-03,23-37,Arsenal FC,Manchester United FC,home
+2023-09-03,23-38,Crystal Palace FC,Wolverhampton Wanderers FC,home
+2023-09-03,23-39,Liverpool FC,Aston Villa FC,home
+2023-09-16,23-40,Aston Villa FC,Crystal Palace FC,home
+2023-09-16,23-41,Fulham FC,Luton Town FC,home
+2023-09-16,23-42,Manchester United FC,Brighton & Hove Albion FC,away
+2023-09-16,23-43,Newcastle United FC,Brentford FC,home
+2023-09-16,23-44,Tottenham Hotspur FC,Sheffield United FC,home
+2023-09-16,23-45,West Ham United FC,Manchester City FC,away
+2023-09-16,23-46,Wolverhampton Wanderers FC,Liverpool FC,away
+2023-09-17,23-47,AFC Bournemouth,Chelsea FC,draw
+2023-09-17,23-48,Everton FC,Arsenal FC,away
+2023-09-18,23-49,Nottingham Forest FC,Burnley FC,draw
+2023-09-23,23-50,Brentford FC,Everton FC,away
+2023-09-23,23-51,Burnley FC,Manchester United FC,away
+2023-09-23,23-52,Crystal Palace FC,Fulham FC,draw
+2023-09-23,23-53,Luton Town FC,Wolverhampton Wanderers FC,draw
+2023-09-23,23-54,Manchester City FC,Nottingham Forest FC,home
+2023-09-24,23-55,Arsenal FC,Tottenham Hotspur FC,draw
+2023-09-24,23-56,Brighton & Hove Albion FC,AFC Bournemouth,home
+2023-09-24,23-57,Chelsea FC,Aston Villa FC,away
+2023-09-24,23-58,Liverpool FC,West Ham United FC,home
+2023-09-24,23-59,Sheffield United FC,Newcastle United FC,away
+2023-09-30,23-60,AFC Bournemouth,Arsenal FC,away
+2023-09-30,23-61,Aston Villa FC,Brighton & Hove Albion FC,home
+2023-09-30,23-62,Everton FC,Luton Town FC,away
+2023-09-30,23-63,Manchester United FC,Crystal Palace FC,away
+2023-09-30,23-64,Newcastle United FC,Burnley FC,home
+2023-09-30,23-65,Tottenham Hotspur FC,Liverpool FC,home
+2023-09-30,23-66,West Ham United FC,Sheffield United FC,home
+2023-09-30,23-67,Wolverhampton Wanderers FC,Manchester City FC,home
+2023-10-01,23-68,Nottingham Forest FC,Brentford FC,draw
+2023-10-02,23-69,Fulham FC,Chelsea FC,away
+2023-10-03,23-70,Luton Town FC,Burnley FC,away
+2023-10-07,23-71,Burnley FC,Chelsea FC,away
+2023-10-07,23-72,Crystal Palace FC,Nottingham Forest FC,draw
+2023-10-07,23-73,Everton FC,AFC Bournemouth,home
+2023-10-07,23-74,Fulham FC,Sheffield United FC,home
+2023-10-07,23-75,Luton Town FC,Tottenham Hotspur FC,away
+2023-10-07,23-76,Manchester United FC,Brentford FC,home
+2023-10-08,23-77,Arsenal FC,Manchester City FC,home
+2023-10-08,23-78,Brighton & Hove Albion FC,Liverpool FC,draw
+2023-10-08,23-79,West Ham United FC,Newcastle United FC,draw
+2023-10-08,23-80,Wolverhampton Wanderers FC,Aston Villa FC,draw
+2023-10-21,23-81,AFC Bournemouth,Wolverhampton Wanderers FC,away
+2023-10-21,23-82,Brentford FC,Burnley FC,home
+2023-10-21,23-83,Chelsea FC,Arsenal FC,draw
+2023-10-21,23-84,Liverpool FC,Everton FC,home
+2023-10-21,23-85,Manchester City FC,Brighton & Hove Albion FC,home
+2023-10-21,23-86,Newcastle United FC,Crystal Palace FC,home
+2023-10-21,23-87,Nottingham Forest FC,Luton Town FC,draw
+2023-10-21,23-88,Sheffield United FC,Manchester United FC,away
+2023-10-22,23-89,Aston Villa FC,West Ham United FC,home
+2023-10-23,23-90,Tottenham Hotspur FC,Fulham FC,home
+2023-10-27,23-91,Crystal Palace FC,Tottenham Hotspur FC,away
+2023-10-28,23-92,AFC Bournemouth,Burnley FC,home
+2023-10-28,23-93,Arsenal FC,Sheffield United FC,home
+2023-10-28,23-94,Chelsea FC,Brentford FC,away
+2023-10-28,23-95,Wolverhampton Wanderers FC,Newcastle United FC,draw
+2023-10-29,23-96,Aston Villa FC,Luton Town FC,home
+2023-10-29,23-97,Brighton & Hove Albion FC,Fulham FC,draw
+2023-10-29,23-98,Liverpool FC,Nottingham Forest FC,home
+2023-10-29,23-99,Manchester United FC,Manchester City FC,away
+2023-10-29,23-100,West Ham United FC,Everton FC,away
+2023-11-04,23-101,Brentford FC,West Ham United FC,home
+2023-11-04,23-102,Burnley FC,Crystal Palace FC,away
+2023-11-04,23-103,Everton FC,Brighton & Hove Albion FC,draw
+2023-11-04,23-104,Fulham FC,Manchester United FC,away
+2023-11-04,23-105,Manchester City FC,AFC Bournemouth,home
+2023-11-04,23-106,Newcastle United FC,Arsenal FC,home
+2023-11-04,23-107,Sheffield United FC,Wolverhampton Wanderers FC,home
+2023-11-05,23-108,Luton Town FC,Liverpool FC,draw
+2023-11-05,23-109,Nottingham Forest FC,Aston Villa FC,home
+2023-11-06,23-110,Tottenham Hotspur FC,Chelsea FC,away
+2023-11-11,23-111,AFC Bournemouth,Newcastle United FC,home
+2023-11-11,23-112,Arsenal FC,Burnley FC,home
+2023-11-11,23-113,Crystal Palace FC,Everton FC,away
+2023-11-11,23-114,Manchester United FC,Luton Town FC,home
+2023-11-11,23-115,Wolverhampton Wanderers FC,Tottenham Hotspur FC,home
+2023-11-12,23-116,Aston Villa FC,Fulham FC,home
+2023-11-12,23-117,Brighton & Hove Albion FC,Sheffield United FC,draw
+2023-11-12,23-118,Chelsea FC,Manchester City FC,draw
+2023-11-12,23-119,Liverpool FC,Brentford FC,home
+2023-11-12,23-120,West Ham United FC,Nottingham Forest FC,home
+2023-11-25,23-121,Brentford FC,Arsenal FC,away
+2023-11-25,23-122,Burnley FC,West Ham United FC,away
+2023-11-25,23-123,Luton Town FC,Crystal Palace FC,home
+2023-11-25,23-124,Manchester City FC,Liverpool FC,draw
+2023-11-25,23-125,Newcastle United FC,Chelsea FC,home
+2023-11-25,23-126,Nottingham Forest FC,Brighton & Hove Albion FC,away
+2023-11-25,23-127,Sheffield United FC,AFC Bournemouth,away
+2023-11-26,23-128,Everton FC,Manchester United FC,away
+2023-11-26,23-129,Tottenham Hotspur FC,Aston Villa FC,away
+2023-11-27,23-130,Fulham FC,Wolverhampton Wanderers FC,home
+2023-12-02,23-131,Arsenal FC,Wolverhampton Wanderers FC,home
+2023-12-02,23-132,Brentford FC,Luton Town FC,home
+2023-12-02,23-133,Burnley FC,Sheffield United FC,home
+2023-12-02,23-134,Newcastle United FC,Manchester United FC,home
+2023-12-02,23-135,Nottingham Forest FC,Everton FC,away
+2023-12-03,23-136,AFC Bournemouth,Aston Villa FC,draw
+2023-12-03,23-137,Chelsea FC,Brighton & Hove Albion FC,home
+2023-12-03,23-138,Liverpool FC,Fulham FC,home
+2023-12-03,23-139,Manchester City FC,Tottenham Hotspur FC,draw
+2023-12-03,23-140,West Ham United FC,Crystal Palace FC,draw
+2023-12-05,23-141,Luton Town FC,Arsenal FC,away
+2023-12-05,23-142,Wolverhampton Wanderers FC,Burnley FC,home
+2023-12-06,23-143,Aston Villa FC,Manchester City FC,home
+2023-12-06,23-144,Brighton & Hove Albion FC,Brentford FC,home
+2023-12-06,23-145,Crystal Palace FC,AFC Bournemouth,away
+2023-12-06,23-146,Fulham FC,Nottingham Forest FC,home
+2023-12-06,23-147,Manchester United FC,Chelsea FC,home
+2023-12-06,23-148,Sheffield United FC,Liverpool FC,away
+2023-12-07,23-149,Everton FC,Newcastle United FC,home
+2023-12-07,23-150,Tottenham Hotspur FC,West Ham United FC,away
+2023-12-09,23-151,Aston Villa FC,Arsenal FC,home
+2023-12-09,23-152,Brighton & Hove Albion FC,Burnley FC,draw
+2023-12-09,23-153,Crystal Palace FC,Liverpool FC,away
+2023-12-09,23-154,Manchester United FC,AFC Bournemouth,away
+2023-12-09,23-155,Sheffield United FC,Brentford FC,home
+2023-12-09,23-156,Wolverhampton Wanderers FC,Nottingham Forest FC,draw
+2023-12-10,23-157,Everton FC,Chelsea FC,home
+2023-12-10,23-158,Fulham FC,West Ham United FC,home
+2023-12-10,23-159,Luton Town FC,Manchester City FC,away
+2023-12-10,23-160,Tottenham Hotspur FC,Newcastle United FC,home
+2023-12-15,23-161,Nottingham Forest FC,Tottenham Hotspur FC,away
+2023-12-16,23-162,Burnley FC,Everton FC,away
+2023-12-16,23-163,Chelsea FC,Sheffield United FC,home
+2023-12-16,23-164,Manchester City FC,Crystal Palace FC,draw
+2023-12-16,23-165,Newcastle United FC,Fulham FC,home
+2023-12-17,23-166,Arsenal FC,Brighton & Hove Albion FC,home
+2023-12-17,23-167,Brentford FC,Aston Villa FC,away
+2023-12-17,23-168,Liverpool FC,Manchester United FC,draw
+2023-12-17,23-169,West Ham United FC,Wolverhampton Wanderers FC,home
+2023-12-21,23-170,Crystal Palace FC,Brighton & Hove Albion FC,draw
+2023-12-22,23-171,Aston Villa FC,Sheffield United FC,draw
+2023-12-23,23-172,Fulham FC,Burnley FC,away
+2023-12-23,23-173,Liverpool FC,Arsenal FC,draw
+2023-12-23,23-174,Luton Town FC,Newcastle United FC,home
+2023-12-23,23-175,Nottingham Forest FC,AFC Bournemouth,away
+2023-12-23,23-176,Tottenham Hotspur FC,Everton FC,home
+2023-12-23,23-177,West Ham United FC,Manchester United FC,home
+2023-12-24,23-178,Wolverhampton Wanderers FC,Chelsea FC,home
+2023-12-26,23-179,AFC Bournemouth,Fulham FC,home
+2023-12-26,23-180,Burnley FC,Liverpool FC,away
+2023-12-26,23-181,Manchester United FC,Aston Villa FC,home
+2023-12-26,23-182,Newcastle United FC,Nottingham Forest FC,away
+2023-12-26,23-183,Sheffield United FC,Luton Town FC,away
+2023-12-27,23-184,Brentford FC,Wolverhampton Wanderers FC,away
+2023-12-27,23-185,Chelsea FC,Crystal Palace FC,home
+2023-12-27,23-186,Everton FC,Manchester City FC,away
+2023-12-28,23-187,Arsenal FC,West Ham United FC,away
+2023-12-28,23-188,Brighton & Hove Albion FC,Tottenham Hotspur FC,home
+2023-12-30,23-189,Aston Villa FC,Burnley FC,home
+2023-12-30,23-190,Crystal Palace FC,Brentford FC,home
+2023-12-30,23-191,Luton Town FC,Chelsea FC,away
+2023-12-30,23-192,Manchester City FC,Sheffield United FC,home
+2023-12-30,23-193,Nottingham Forest FC,Manchester United FC,home
+2023-12-30,23-194,Wolverhampton Wanderers FC,Everton FC,home
+2023-12-31,23-195,Fulham FC,Arsenal FC,home
+2023-12-31,23-196,Tottenham Hotspur FC,AFC Bournemouth,home
+2024-01-01,23-197,Liverpool FC,Newcastle United FC,home
+2024-01-02,23-198,West Ham United FC,Brighton & Hove Albion FC,draw
+2024-01-12,23-199,Burnley FC,Luton Town FC,draw
+2024-01-13,23-200,Chelsea FC,Fulham FC,home
+2024-01-13,23-201,Newcastle United FC,Manchester City FC,away
+2024-01-14,23-202,Everton FC,Aston Villa FC,draw
+2024-01-14,23-203,Manchester United FC,Tottenham Hotspur FC,draw
+2024-01-20,23-204,Arsenal FC,Crystal Palace FC,home
+2024-01-20,23-205,Brentford FC,Nottingham Forest FC,home
+2024-01-21,23-206,AFC Bournemouth,Liverpool FC,away
+2024-01-21,23-207,Sheffield United FC,West Ham United FC,draw
+2024-01-22,23-208,Brighton & Hove Albion FC,Wolverhampton Wanderers FC,draw
+2024-01-30,23-209,Aston Villa FC,Newcastle United FC,away
+2024-01-30,23-210,Crystal Palace FC,Sheffield United FC,home
+2024-01-30,23-211,Fulham FC,Everton FC,draw
+2024-01-30,23-212,Luton Town FC,Brighton & Hove Albion FC,home
+2024-01-30,23-213,Nottingham Forest FC,Arsenal FC,away
+2024-01-31,23-214,Liverpool FC,Chelsea FC,home
+2024-01-31,23-215,Manchester City FC,Burnley FC,home
+2024-01-31,23-216,Tottenham Hotspur FC,Brentford FC,home
+2024-02-01,23-217,West Ham United FC,AFC Bournemouth,draw
+2024-02-01,23-218,Wolverhampton Wanderers FC,Manchester United FC,away
+2024-02-03,23-219,Brighton & Hove Albion FC,Crystal Palace FC,home
+2024-02-03,23-220,Burnley FC,Fulham FC,draw
+2024-02-03,23-221,Everton FC,Tottenham Hotspur FC,draw
+2024-02-03,23-222,Newcastle United FC,Luton Town FC,draw
+2024-02-03,23-223,Sheffield United FC,Aston Villa FC,away
+2024-02-04,23-224,AFC Bournemouth,Nottingham Forest FC,draw
+2024-02-04,23-225,Arsenal FC,Liverpool FC,home
+2024-02-04,23-226,Chelsea FC,Wolverhampton Wanderers FC,away
+2024-02-04,23-227,Manchester United FC,West Ham United FC,home
+2024-02-05,23-228,Brentford FC,Manchester City FC,away
+2024-02-10,23-229,Fulham FC,AFC Bournemouth,home
+2024-02-10,23-230,Liverpool FC,Burnley FC,home
+2024-02-10,23-231,Luton Town FC,Sheffield United FC,away
+2024-02-10,23-232,Manchester City FC,Everton FC,home
+2024-02-10,23-233,Nottingham Forest FC,Newcastle United FC,away
+2024-02-10,23-234,Tottenham Hotspur FC,Brighton & Hove Albion FC,home
+2024-02-10,23-235,Wolverhampton Wanderers FC,Brentford FC,away
+2024-02-11,23-236,Aston Villa FC,Manchester United FC,away
+2024-02-11,23-237,West Ham United FC,Arsenal FC,away
+2024-02-12,23-238,Crystal Palace FC,Chelsea FC,away
+2024-02-17,23-239,Brentford FC,Liverpool FC,away
+2024-02-17,23-240,Burnley FC,Arsenal FC,away
+2024-02-17,23-241,Fulham FC,Aston Villa FC,away
+2024-02-17,23-242,Manchester City FC,Chelsea FC,draw
+2024-02-17,23-243,Newcastle United FC,AFC Bournemouth,draw
+2024-02-17,23-244,Nottingham Forest FC,West Ham United FC,home
+2024-02-17,23-245,Tottenham Hotspur FC,Wolverhampton Wanderers FC,away
+2024-02-18,23-246,Luton Town FC,Manchester United FC,away
+2024-02-18,23-247,Sheffield United FC,Brighton & Hove Albion FC,away
+2024-02-19,23-248,Everton FC,Crystal Palace FC,draw
+2024-02-20,23-249,Manchester City FC,Brentford FC,home
+2024-02-21,23-250,Liverpool FC,Luton Town FC,home
+2024-02-24,23-251,AFC Bournemouth,Manchester City FC,away
+2024-02-24,23-252,Arsenal FC,Newcastle United FC,home
+2024-02-24,23-253,Aston Villa FC,Nottingham Forest FC,home
+2024-02-24,23-254,Brighton & Hove Albion FC,Everton FC,draw
+2024-02-24,23-255,Crystal Palace FC,Burnley FC,home
+2024-02-24,23-256,Manchester United FC,Fulham FC,away
+2024-02-25,23-257,Wolverhampton Wanderers FC,Sheffield United FC,home
+2024-02-26,23-258,West Ham United FC,Brentford FC,home
+2024-03-02,23-259,Brentford FC,Chelsea FC,draw
+2024-03-02,23-260,Everton FC,West Ham United FC,away
+2024-03-02,23-261,Fulham FC,Brighton & Hove Albion FC,home
+2024-03-02,23-262,Luton Town FC,Aston Villa FC,away
+2024-03-02,23-263,Newcastle United FC,Wolverhampton Wanderers FC,home
+2024-03-02,23-264,Nottingham Forest FC,Liverpool FC,away
+2024-03-02,23-265,Tottenham Hotspur FC,Crystal Palace FC,home
+2024-03-03,23-266,Burnley FC,AFC Bournemouth,away
+2024-03-03,23-267,Manchester City FC,Manchester United FC,home
+2024-03-04,23-268,Sheffield United FC,Arsenal FC,away
+2024-03-09,23-269,AFC Bournemouth,Sheffield United FC,draw
+2024-03-09,23-270,Arsenal FC,Brentford FC,home
+2024-03-09,23-271,Crystal Palace FC,Luton Town FC,draw
+2024-03-09,23-272,Manchester United FC,Everton FC,home
+2024-03-09,23-273,Wolverhampton Wanderers FC,Fulham FC,home
+2024-03-10,23-274,Aston Villa FC,Tottenham Hotspur FC,away
+2024-03-10,23-275,Brighton & Hove Albion FC,Nottingham Forest FC,home
+2024-03-10,23-276,Liverpool FC,Manchester City FC,draw
+2024-03-10,23-277,West Ham United FC,Burnley FC,draw
+2024-03-11,23-278,Chelsea FC,Newcastle United FC,home
+2024-03-13,23-279,AFC Bournemouth,Luton Town FC,home
+2024-03-16,23-280,Burnley FC,Brentford FC,home
+2024-03-16,23-281,Fulham FC,Tottenham Hotspur FC,home
+2024-03-16,23-282,Luton Town FC,Nottingham Forest FC,draw
+2024-03-17,23-283,West Ham United FC,Aston Villa FC,draw
+2024-03-30,23-284,AFC Bournemouth,Everton FC,home
+2024-03-30,23-285,Aston Villa FC,Wolverhampton Wanderers FC,home
+2024-03-30,23-286,Brentford FC,Manchester United FC,draw
+2024-03-30,23-287,Chelsea FC,Burnley FC,draw
+2024-03-30,23-288,Newcastle United FC,West Ham United FC,home
+2024-03-30,23-289,Nottingham Forest FC,Crystal Palace FC,draw
+2024-03-30,23-290,Sheffield United FC,Fulham FC,draw
+2024-03-30,23-291,Tottenham Hotspur FC,Luton Town FC,home
+2024-03-31,23-292,Liverpool FC,Brighton & Hove Albion FC,home
+2024-03-31,23-293,Manchester City FC,Arsenal FC,draw
+2024-04-02,23-294,AFC Bournemouth,Crystal Palace FC,home
+2024-04-02,23-295,Burnley FC,Wolverhampton Wanderers FC,draw
+2024-04-02,23-296,Newcastle United FC,Everton FC,draw
+2024-04-02,23-297,Nottingham Forest FC,Fulham FC,home
+2024-04-02,23-298,West Ham United FC,Tottenham Hotspur FC,draw
+2024-04-03,23-299,Arsenal FC,Luton Town FC,home
+2024-04-03,23-300,Brentford FC,Brighton & Hove Albion FC,draw
+2024-04-03,23-301,Manchester City FC,Aston Villa FC,home
+2024-04-04,23-302,Chelsea FC,Manchester United FC,home
+2024-04-04,23-303,Liverpool FC,Sheffield United FC,home
+2024-04-06,23-304,Aston Villa FC,Brentford FC,draw
+2024-04-06,23-305,Brighton & Hove Albion FC,Arsenal FC,away
+2024-04-06,23-306,Crystal Palace FC,Manchester City FC,away
+2024-04-06,23-307,Everton FC,Burnley FC,home
+2024-04-06,23-308,Fulham FC,Newcastle United FC,away
+2024-04-06,23-309,Luton Town FC,AFC Bournemouth,home
+2024-04-06,23-310,Wolverhampton Wanderers FC,West Ham United FC,away
+2024-04-07,23-311,Manchester United FC,Liverpool FC,draw
+2024-04-07,23-312,Sheffield United FC,Chelsea FC,draw
+2024-04-07,23-313,Tottenham Hotspur FC,Nottingham Forest FC,home
+2024-04-13,23-314,AFC Bournemouth,Manchester United FC,draw
+2024-04-13,23-315,Brentford FC,Sheffield United FC,home
+2024-04-13,23-316,Burnley FC,Brighton & Hove Albion FC,draw
+2024-04-13,23-317,Manchester City FC,Luton Town FC,home
+2024-04-13,23-318,Newcastle United FC,Tottenham Hotspur FC,home
+2024-04-13,23-319,Nottingham Forest FC,Wolverhampton Wanderers FC,draw
+2024-04-14,23-320,Arsenal FC,Aston Villa FC,away
+2024-04-14,23-321,Liverpool FC,Crystal Palace FC,away
+2024-04-14,23-322,West Ham United FC,Fulham FC,away
+2024-04-15,23-323,Chelsea FC,Everton FC,home
+2024-04-20,23-324,Luton Town FC,Brentford FC,away
+2024-04-20,23-325,Sheffield United FC,Burnley FC,away
+2024-04-20,23-326,Wolverhampton Wanderers FC,Arsenal FC,away
+2024-04-21,23-327,Aston Villa FC,AFC Bournemouth,home
+2024-04-21,23-328,Crystal Palace FC,West Ham United FC,home
+2024-04-21,23-329,Everton FC,Nottingham Forest FC,home
+2024-04-21,23-330,Fulham FC,Liverpool FC,away
+2024-04-23,23-331,Arsenal FC,Chelsea FC,home
+2024-04-24,23-332,Crystal Palace FC,Newcastle United FC,home
+2024-04-24,23-333,Everton FC,Liverpool FC,home
+2024-04-24,23-334,Manchester United FC,Sheffield United FC,home
+2024-04-24,23-335,Wolverhampton Wanderers FC,AFC Bournemouth,away
+2024-04-25,23-336,Brighton & Hove Albion FC,Manchester City FC,away
+2024-04-27,23-337,Aston Villa FC,Chelsea FC,draw
+2024-04-27,23-338,Everton FC,Brentford FC,home
+2024-04-27,23-339,Fulham FC,Crystal Palace FC,draw
+2024-04-27,23-340,Manchester United FC,Burnley FC,draw
+2024-04-27,23-341,Newcastle United FC,Sheffield United FC,home
+2024-04-27,23-342,West Ham United FC,Liverpool FC,draw
+2024-04-27,23-343,Wolverhampton Wanderers FC,Luton Town FC,home
+2024-04-28,23-344,AFC Bournemouth,Brighton & Hove Albion FC,home
+2024-04-28,23-345,Nottingham Forest FC,Manchester City FC,away
+2024-04-28,23-346,Tottenham Hotspur FC,Arsenal FC,away
+2024-05-02,23-347,Chelsea FC,Tottenham Hotspur FC,home
+2024-05-03,23-348,Luton Town FC,Everton FC,draw
+2024-05-04,23-349,Arsenal FC,AFC Bournemouth,home
+2024-05-04,23-350,Brentford FC,Fulham FC,draw
+2024-05-04,23-351,Burnley FC,Newcastle United FC,away
+2024-05-04,23-352,Manchester City FC,Wolverhampton Wanderers FC,home
+2024-05-04,23-353,Sheffield United FC,Nottingham Forest FC,away
+2024-05-05,23-354,Brighton & Hove Albion FC,Aston Villa FC,home
+2024-05-05,23-355,Chelsea FC,West Ham United FC,home
+2024-05-05,23-356,Liverpool FC,Tottenham Hotspur FC,home
+2024-05-06,23-357,Crystal Palace FC,Manchester United FC,home
+2024-05-11,23-358,AFC Bournemouth,Brentford FC,away
+2024-05-11,23-359,Everton FC,Sheffield United FC,home
+2024-05-11,23-360,Fulham FC,Manchester City FC,away
+2024-05-11,23-361,Newcastle United FC,Brighton & Hove Albion FC,draw
+2024-05-11,23-362,Nottingham Forest FC,Chelsea FC,away
+2024-05-11,23-363,Tottenham Hotspur FC,Burnley FC,home
+2024-05-11,23-364,West Ham United FC,Luton Town FC,home
+2024-05-11,23-365,Wolverhampton Wanderers FC,Crystal Palace FC,away
+2024-05-12,23-366,Manchester United FC,Arsenal FC,away
+2024-05-13,23-367,Aston Villa FC,Liverpool FC,draw
+2024-05-14,23-368,Tottenham Hotspur FC,Manchester City FC,away
+2024-05-15,23-369,Brighton & Hove Albion FC,Chelsea FC,away
+2024-05-15,23-370,Manchester United FC,Newcastle United FC,home
+2024-05-19,23-371,Arsenal FC,Everton FC,home
+2024-05-19,23-372,Brentford FC,Newcastle United FC,away
+2024-05-19,23-373,Brighton & Hove Albion FC,Manchester United FC,away
+2024-05-19,23-374,Burnley FC,Nottingham Forest FC,away
+2024-05-19,23-375,Chelsea FC,AFC Bournemouth,home
+2024-05-19,23-376,Crystal Palace FC,Aston Villa FC,home
+2024-05-19,23-377,Liverpool FC,Wolverhampton Wanderers FC,home
+2024-05-19,23-378,Luton Town FC,Fulham FC,away
+2024-05-19,23-379,Manchester City FC,West Ham United FC,home
+2024-05-19,23-380,Sheffield United FC,Tottenham Hotspur FC,away
+2024-08-16,24-1,Manchester United FC,Fulham FC,home
+2024-08-17,24-2,Arsenal FC,Wolverhampton Wanderers FC,home
+2024-08-17,24-3,Everton FC,Brighton & Hove Albion FC,away
+2024-08-17,24-4,Ipswich Town FC,Liverpool FC,away
+2024-08-17,24-5,Newcastle United FC,Southampton FC,home
+2024-08-17,24-6,Nottingham Forest FC,AFC Bournemouth,draw
+2024-08-17,24-7,West Ham United FC,Aston Villa FC,away
+2024-08-18,24-8,Brentford FC,Crystal Palace FC,home
+2024-08-18,24-9,Chelsea FC,Manchester City FC,away
+2024-08-19,24-10,Leicester City FC,Tottenham Hotspur FC,draw
+2024-08-24,24-11,Aston Villa FC,Arsenal FC,away
+2024-08-24,24-12,Brighton & Hove Albion FC,Manchester United FC,home
+2024-08-24,24-13,Crystal Palace FC,West Ham United FC,away
+2024-08-24,24-14,Fulham FC,Leicester City FC,home
+2024-08-24,24-15,Manchester City FC,Ipswich Town FC,home
+2024-08-24,24-16,Southampton FC,Nottingham Forest FC,away
+2024-08-24,24-17,Tottenham Hotspur FC,Everton FC,home
+2024-08-25,24-18,AFC Bournemouth,Newcastle United FC,draw
+2024-08-25,24-19,Liverpool FC,Brentford FC,home
+2024-08-25,24-20,Wolverhampton Wanderers FC,Chelsea FC,away
+2024-08-31,24-21,Arsenal FC,Brighton & Hove Albion FC,draw
+2024-08-31,24-22,Brentford FC,Southampton FC,home
+2024-08-31,24-23,Everton FC,AFC Bournemouth,away
+2024-08-31,24-24,Ipswich Town FC,Fulham FC,draw
+2024-08-31,24-25,Leicester City FC,Aston Villa FC,away
+2024-08-31,24-26,Nottingham Forest FC,Wolverhampton Wanderers FC,draw
+2024-08-31,24-27,West Ham United FC,Manchester City FC,away
+2024-09-01,24-28,Chelsea FC,Crystal Palace FC,draw
+2024-09-01,24-29,Manchester United FC,Liverpool FC,away
+2024-09-01,24-30,Newcastle United FC,Tottenham Hotspur FC,home
+2024-09-14,24-31,AFC Bournemouth,Chelsea FC,away
+2024-09-14,24-32,Aston Villa FC,Everton FC,home
+2024-09-14,24-33,Brighton & Hove Albion FC,Ipswich Town FC,draw
+2024-09-14,24-34,Crystal Palace FC,Leicester City FC,draw
+2024-09-14,24-35,Fulham FC,West Ham United FC,draw
+2024-09-14,24-36,Liverpool FC,Nottingham Forest FC,away
+2024-09-14,24-37,Manchester City FC,Brentford FC,home
+2024-09-14,24-38,Southampton FC,Manchester United FC,away
+2024-09-15,24-39,Tottenham Hotspur FC,Arsenal FC,away
+2024-09-15,24-40,Wolverhampton Wanderers FC,Newcastle United FC,away
+2024-09-21,24-41,Aston Villa FC,Wolverhampton Wanderers FC,home
+2024-09-21,24-42,Crystal Palace FC,Manchester United FC,draw
+2024-09-21,24-43,Fulham FC,Newcastle United FC,home
+2024-09-21,24-44,Leicester City FC,Everton FC,draw
+2024-09-21,24-45,Liverpool FC,AFC Bournemouth,home
+2024-09-21,24-46,Southampton FC,Ipswich Town FC,draw
+2024-09-21,24-47,Tottenham Hotspur FC,Brentford FC,home
+2024-09-21,24-48,West Ham United FC,Chelsea FC,away
+2024-09-22,24-49,Brighton & Hove Albion FC,Nottingham Forest FC,draw
+2024-09-22,24-50,Manchester City FC,Arsenal FC,draw
+2024-09-28,24-51,Arsenal FC,Leicester City FC,home
+2024-09-28,24-52,Brentford FC,West Ham United FC,draw
+2024-09-28,24-53,Chelsea FC,Brighton & Hove Albion FC,home
+2024-09-28,24-54,Everton FC,Crystal Palace FC,home
+2024-09-28,24-55,Newcastle United FC,Manchester City FC,draw
+2024-09-28,24-56,Nottingham Forest FC,Fulham FC,away
+2024-09-28,24-57,Wolverhampton Wanderers FC,Liverpool FC,away
+2024-09-29,24-58,Ipswich Town FC,Aston Villa FC,draw
+2024-09-29,24-59,Manchester United FC,Tottenham Hotspur FC,away
+2024-09-30,24-60,AFC Bournemouth,Southampton FC,home
+2024-10-05,24-61,Arsenal FC,Southampton FC,home
+2024-10-05,24-62,Brentford FC,Wolverhampton Wanderers FC,home
+2024-10-05,24-63,Crystal Palace FC,Liverpool FC,away
+2024-10-05,24-64,Everton FC,Newcastle United FC,draw
+2024-10-05,24-65,Leicester City FC,AFC Bournemouth,home
+2024-10-05,24-66,Manchester City FC,Fulham FC,home
+2024-10-05,24-67,West Ham United FC,Ipswich Town FC,home
+2024-10-06,24-68,Aston Villa FC,Manchester United FC,draw
+2024-10-06,24-69,Brighton & Hove Albion FC,Tottenham Hotspur FC,home
+2024-10-06,24-70,Chelsea FC,Nottingham Forest FC,draw
+2024-10-19,24-71,AFC Bournemouth,Arsenal FC,home
+2024-10-19,24-72,Fulham FC,Aston Villa FC,away
+2024-10-19,24-73,Ipswich Town FC,Everton FC,away
+2024-10-19,24-74,Manchester United FC,Brentford FC,home
+2024-10-19,24-75,Newcastle United FC,Brighton & Hove Albion FC,away
+2024-10-19,24-76,Southampton FC,Leicester City FC,away
+2024-10-19,24-77,Tottenham Hotspur FC,West Ham United FC,home
+2024-10-20,24-78,Liverpool FC,Chelsea FC,home
+2024-10-20,24-79,Wolverhampton Wanderers FC,Manchester City FC,away
+2024-10-21,24-80,Nottingham Forest FC,Crystal Palace FC,home
+2024-10-25,24-81,Leicester City FC,Nottingham Forest FC,away
+2024-10-26,24-82,Aston Villa FC,AFC Bournemouth,draw
+2024-10-26,24-83,Brentford FC,Ipswich Town FC,home
+2024-10-26,24-84,Brighton & Hove Albion FC,Wolverhampton Wanderers FC,draw
+2024-10-26,24-85,Everton FC,Fulham FC,draw
+2024-10-26,24-86,Manchester City FC,Southampton FC,home
+2024-10-27,24-87,Arsenal FC,Liverpool FC,draw
+2024-10-27,24-88,Chelsea FC,Newcastle United FC,home
+2024-10-27,24-89,Crystal Palace FC,Tottenham Hotspur FC,home
+2024-10-27,24-90,West Ham United FC,Manchester United FC,home
+2024-11-02,24-91,AFC Bournemouth,Manchester City FC,home
+2024-11-02,24-92,Ipswich Town FC,Leicester City FC,draw
+2024-11-02,24-93,Liverpool FC,Brighton & Hove Albion FC,home
+2024-11-02,24-94,Newcastle United FC,Arsenal FC,home
+2024-11-02,24-95,Nottingham Forest FC,West Ham United FC,home
+2024-11-02,24-96,Southampton FC,Everton FC,home
+2024-11-02,24-97,Wolverhampton Wanderers FC,Crystal Palace FC,draw
+2024-11-03,24-98,Manchester United FC,Chelsea FC,draw
+2024-11-03,24-99,Tottenham Hotspur FC,Aston Villa FC,home
+2024-11-04,24-100,Fulham FC,Brentford FC,home
+2024-11-09,24-101,Brentford FC,AFC Bournemouth,home
+2024-11-09,24-102,Brighton & Hove Albion FC,Manchester City FC,home
+2024-11-09,24-103,Crystal Palace FC,Fulham FC,away
+2024-11-09,24-104,Liverpool FC,Aston Villa FC,home
+2024-11-09,24-105,West Ham United FC,Everton FC,draw
+2024-11-09,24-106,Wolverhampton Wanderers FC,Southampton FC,home
+2024-11-10,24-107,Chelsea FC,Arsenal FC,draw
+2024-11-10,24-108,Manchester United FC,Leicester City FC,home
+2024-11-10,24-109,Nottingham Forest FC,Newcastle United FC,away
+2024-11-10,24-110,Tottenham Hotspur FC,Ipswich Town FC,away
+2024-11-23,24-111,AFC Bournemouth,Brighton & Hove Albion FC,away
+2024-11-23,24-112,Arsenal FC,Nottingham Forest FC,home
+2024-11-23,24-113,Aston Villa FC,Crystal Palace FC,draw
+2024-11-23,24-114,Everton FC,Brentford FC,draw
+2024-11-23,24-115,Fulham FC,Wolverhampton Wanderers FC,away
+2024-11-23,24-116,Leicester City FC,Chelsea FC,away
+2024-11-23,24-117,Manchester City FC,Tottenham Hotspur FC,away
+2024-11-24,24-118,Ipswich Town FC,Manchester United FC,draw
+2024-11-24,24-119,Southampton FC,Liverpool FC,away
+2024-11-25,24-120,Newcastle United FC,West Ham United FC,away
+2024-11-29,24-121,Brighton & Hove Albion FC,Southampton FC,draw
+2024-11-30,24-122,Brentford FC,Leicester City FC,home
+2024-11-30,24-123,Crystal Palace FC,Newcastle United FC,draw
+2024-11-30,24-124,Nottingham Forest FC,Ipswich Town FC,home
+2024-11-30,24-125,West Ham United FC,Arsenal FC,away
+2024-11-30,24-126,Wolverhampton Wanderers FC,AFC Bournemouth,away
+2024-12-01,24-127,Chelsea FC,Aston Villa FC,home
+2024-12-01,24-128,Liverpool FC,Manchester City FC,home
+2024-12-01,24-129,Manchester United FC,Everton FC,home
+2024-12-01,24-130,Tottenham Hotspur FC,Fulham FC,draw
+2024-12-03,24-131,Ipswich Town FC,Crystal Palace FC,away
+2024-12-03,24-132,Leicester City FC,West Ham United FC,home
+2024-12-04,24-133,Arsenal FC,Manchester United FC,home
+2024-12-04,24-134,Aston Villa FC,Brentford FC,home
+2024-12-04,24-135,Everton FC,Wolverhampton Wanderers FC,home
+2024-12-04,24-136,Manchester City FC,Nottingham Forest FC,home
+2024-12-04,24-137,Newcastle United FC,Liverpool FC,draw
+2024-12-04,24-138,Southampton FC,Chelsea FC,away
+2024-12-05,24-139,AFC Bournemouth,Tottenham Hotspur FC,home
+2024-12-05,24-140,Fulham FC,Brighton & Hove Albion FC,home
+2024-12-07,24-141,Aston Villa FC,Southampton FC,home
+2024-12-07,24-142,Brentford FC,Newcastle United FC,home
+2024-12-07,24-143,Crystal Palace FC,Manchester City FC,draw
+2024-12-07,24-144,Manchester United FC,Nottingham Forest FC,away
+2024-12-08,24-145,Fulham FC,Arsenal FC,draw
+2024-12-08,24-146,Ipswich Town FC,AFC Bournemouth,away
+2024-12-08,24-147,Leicester City FC,Brighton & Hove Albion FC,draw
+2024-12-08,24-148,Tottenham Hotspur FC,Chelsea FC,away
+2024-12-09,24-149,West Ham United FC,Wolverhampton Wanderers FC,home
+2024-12-14,24-150,Arsenal FC,Everton FC,draw
+2024-12-14,24-151,Liverpool FC,Fulham FC,draw
+2024-12-14,24-152,Newcastle United FC,Leicester City FC,home
+2024-12-14,24-153,Nottingham Forest FC,Aston Villa FC,home
+2024-12-14,24-154,Wolverhampton Wanderers FC,Ipswich Town FC,away
+2024-12-15,24-155,Brighton & Hove Albion FC,Crystal Palace FC,away
+2024-12-15,24-156,Chelsea FC,Brentford FC,home
+2024-12-15,24-157,Manchester City FC,Manchester United FC,away
+2024-12-15,24-158,Southampton FC,Tottenham Hotspur FC,away
+2024-12-16,24-159,AFC Bournemouth,West Ham United FC,draw
+2024-12-21,24-160,Aston Villa FC,Manchester City FC,home
+2024-12-21,24-161,Brentford FC,Nottingham Forest FC,away
+2024-12-21,24-162,Crystal Palace FC,Arsenal FC,away
+2024-12-21,24-163,Ipswich Town FC,Newcastle United FC,away
+2024-12-21,24-164,West Ham United FC,Brighton & Hove Albion FC,draw
+2024-12-22,24-165,Everton FC,Chelsea FC,draw
+2024-12-22,24-166,Fulham FC,Southampton FC,draw
+2024-12-22,24-167,Leicester City FC,Wolverhampton Wanderers FC,away
+2024-12-22,24-168,Manchester United FC,AFC Bournemouth,away
+2024-12-22,24-169,Tottenham Hotspur FC,Liverpool FC,away
+2024-12-26,24-170,AFC Bournemouth,Crystal Palace FC,draw
+2024-12-26,24-171,Chelsea FC,Fulham FC,away
+2024-12-26,24-172,Liverpool FC,Leicester City FC,home
+2024-12-26,24-173,Manchester City FC,Everton FC,draw
+2024-12-26,24-174,Newcastle United FC,Aston Villa FC,home
+2024-12-26,24-175,Nottingham Forest FC,Tottenham Hotspur FC,home
+2024-12-26,24-176,Southampton FC,West Ham United FC,away
+2024-12-26,24-177,Wolverhampton Wanderers FC,Manchester United FC,home
+2024-12-27,24-178,Arsenal FC,Ipswich Town FC,home
+2024-12-27,24-179,Brighton & Hove Albion FC,Brentford FC,draw
+2024-12-29,24-180,Crystal Palace FC,Southampton FC,home
+2024-12-29,24-181,Everton FC,Nottingham Forest FC,away
+2024-12-29,24-182,Fulham FC,AFC Bournemouth,draw
+2024-12-29,24-183,Leicester City FC,Manchester City FC,away
+2024-12-29,24-184,Tottenham Hotspur FC,Wolverhampton Wanderers FC,draw
+2024-12-29,24-185,West Ham United FC,Liverpool FC,away
+2024-12-30,24-186,Aston Villa FC,Brighton & Hove Albion FC,draw
+2024-12-30,24-187,Ipswich Town FC,Chelsea FC,home
+2024-12-30,24-188,Manchester United FC,Newcastle United FC,away
+2025-01-01,24-189,Brentford FC,Arsenal FC,away
+2025-01-04,24-190,AFC Bournemouth,Everton FC,home
+2025-01-04,24-191,Aston Villa FC,Leicester City FC,home
+2025-01-04,24-192,Brighton & Hove Albion FC,Arsenal FC,draw
+2025-01-04,24-193,Crystal Palace FC,Chelsea FC,draw
+2025-01-04,24-194,Manchester City FC,West Ham United FC,home
+2025-01-04,24-195,Southampton FC,Brentford FC,away
+2025-01-04,24-196,Tottenham Hotspur FC,Newcastle United FC,away
+2025-01-05,24-197,Fulham FC,Ipswich Town FC,draw
+2025-01-05,24-198,Liverpool FC,Manchester United FC,draw
+2025-01-06,24-199,Wolverhampton Wanderers FC,Nottingham Forest FC,away
+2025-01-14,24-200,Brentford FC,Manchester City FC,draw
+2025-01-14,24-201,Chelsea FC,AFC Bournemouth,draw
+2025-01-14,24-202,Nottingham Forest FC,Liverpool FC,draw
+2025-01-14,24-203,West Ham United FC,Fulham FC,home
+2025-01-15,24-204,Arsenal FC,Tottenham Hotspur FC,home
+2025-01-15,24-205,Everton FC,Aston Villa FC,away
+2025-01-15,24-206,Leicester City FC,Crystal Palace FC,away
+2025-01-15,24-207,Newcastle United FC,Wolverhampton Wanderers FC,home
+2025-01-16,24-208,Ipswich Town FC,Brighton & Hove Albion FC,away
+2025-01-16,24-209,Manchester United FC,Southampton FC,home
+2025-01-18,24-210,Arsenal FC,Aston Villa FC,draw
+2025-01-18,24-211,Brentford FC,Liverpool FC,away
+2025-01-18,24-212,Leicester City FC,Fulham FC,away
+2025-01-18,24-213,Newcastle United FC,AFC Bournemouth,away
+2025-01-18,24-214,West Ham United FC,Crystal Palace FC,away
+2025-01-19,24-215,Everton FC,Tottenham Hotspur FC,home
+2025-01-19,24-216,Ipswich Town FC,Manchester City FC,away
+2025-01-19,24-217,Manchester United FC,Brighton & Hove Albion FC,away
+2025-01-19,24-218,Nottingham Forest FC,Southampton FC,home
+2025-01-20,24-219,Chelsea FC,Wolverhampton Wanderers FC,home
+2025-01-25,24-220,AFC Bournemouth,Nottingham Forest FC,home
+2025-01-25,24-221,Brighton & Hove Albion FC,Everton FC,away
+2025-01-25,24-222,Liverpool FC,Ipswich Town FC,home
+2025-01-25,24-223,Manchester City FC,Chelsea FC,home
+2025-01-25,24-224,Southampton FC,Newcastle United FC,away
+2025-01-25,24-225,Wolverhampton Wanderers FC,Arsenal FC,away
+2025-01-26,24-226,Aston Villa FC,West Ham United FC,draw
+2025-01-26,24-227,Crystal Palace FC,Brentford FC,away
+2025-01-26,24-228,Fulham FC,Manchester United FC,away
+2025-01-26,24-229,Tottenham Hotspur FC,Leicester City FC,away
+2025-02-01,24-230,AFC Bournemouth,Liverpool FC,away
+2025-02-01,24-231,Everton FC,Leicester City FC,home
+2025-02-01,24-232,Ipswich Town FC,Southampton FC,away
+2025-02-01,24-233,Newcastle United FC,Fulham FC,away
+2025-02-01,24-234,Nottingham Forest FC,Brighton & Hove Albion FC,home
+2025-02-01,24-235,Wolverhampton Wanderers FC,Aston Villa FC,home
+2025-02-02,24-236,Arsenal FC,Manchester City FC,home
+2025-02-02,24-237,Brentford FC,Tottenham Hotspur FC,away
+2025-02-02,24-238,Manchester United FC,Crystal Palace FC,away
+2025-02-03,24-239,Chelsea FC,West Ham United FC,home
+2025-02-12,24-240,Everton FC,Liverpool FC,draw
+2025-02-14,24-241,Brighton & Hove Albion FC,Chelsea FC,home
+2025-02-15,24-242,Aston Villa FC,Ipswich Town FC,draw
+2025-02-15,24-243,Crystal Palace FC,Everton FC,away
+2025-02-15,24-244,Fulham FC,Nottingham Forest FC,home
+2025-02-15,24-245,Leicester City FC,Arsenal FC,away
+2025-02-15,24-246,Manchester City FC,Newcastle United FC,home
+2025-02-15,24-247,Southampton FC,AFC Bournemouth,away
+2025-02-15,24-248,West Ham United FC,Brentford FC,away
+2025-02-16,24-249,Liverpool FC,Wolverhampton Wanderers FC,home
+2025-02-16,24-250,Tottenham Hotspur FC,Manchester United FC,home
+2025-02-19,24-251,Aston Villa FC,Liverpool FC,draw
+2025-02-21,24-252,Leicester City FC,Brentford FC,away
+2025-02-22,24-253,AFC Bournemouth,Wolverhampton Wanderers FC,away
+2025-02-22,24-254,Arsenal FC,West Ham United FC,away
+2025-02-22,24-255,Aston Villa FC,Chelsea FC,home
+2025-02-22,24-256,Everton FC,Manchester United FC,draw
+2025-02-22,24-257,Fulham FC,Crystal Palace FC,away
+2025-02-22,24-258,Ipswich Town FC,Tottenham Hotspur FC,away
+2025-02-22,24-259,Southampton FC,Brighton & Hove Albion FC,away
+2025-02-23,24-260,Manchester City FC,Liverpool FC,away
+2025-02-23,24-261,Newcastle United FC,Nottingham Forest FC,home
+2025-02-25,24-262,Brighton & Hove Albion FC,AFC Bournemouth,home
+2025-02-25,24-263,Chelsea FC,Southampton FC,home
+2025-02-25,24-264,Crystal Palace FC,Aston Villa FC,home
+2025-02-25,24-265,Wolverhampton Wanderers FC,Fulham FC,away
+2025-02-26,24-266,Brentford FC,Everton FC,draw
+2025-02-26,24-267,Liverpool FC,Newcastle United FC,home
+2025-02-26,24-268,Manchester United FC,Ipswich Town FC,home
+2025-02-26,24-269,Nottingham Forest FC,Arsenal FC,draw
+2025-02-26,24-270,Tottenham Hotspur FC,Manchester City FC,away
+2025-02-27,24-271,West Ham United FC,Leicester City FC,home
+2025-03-08,24-272,Brentford FC,Aston Villa FC,away
+2025-03-08,24-273,Brighton & Hove Albion FC,Fulham FC,home
+2025-03-08,24-274,Crystal Palace FC,Ipswich Town FC,home
+2025-03-08,24-275,Liverpool FC,Southampton FC,home
+2025-03-08,24-276,Nottingham Forest FC,Manchester City FC,home
+2025-03-08,24-277,Wolverhampton Wanderers FC,Everton FC,draw
+2025-03-09,24-278,Chelsea FC,Leicester City FC,home
+2025-03-09,24-279,Manchester United FC,Arsenal FC,draw
+2025-03-09,24-280,Tottenham Hotspur FC,AFC Bournemouth,draw
+2025-03-10,24-281,West Ham United FC,Newcastle United FC,away
+2025-03-15,24-282,AFC Bournemouth,Brentford FC,away
+2025-03-15,24-283,Everton FC,West Ham United FC,draw
+2025-03-15,24-284,Ipswich Town FC,Nottingham Forest FC,away
+2025-03-15,24-285,Manchester City FC,Brighton & Hove Albion FC,draw
+2025-03-15,24-286,Southampton FC,Wolverhampton Wanderers FC,away
+2025-03-16,24-287,Arsenal FC,Chelsea FC,home
+2025-03-16,24-288,Fulham FC,Tottenham Hotspur FC,home
+2025-03-16,24-289,Leicester City FC,Manchester United FC,away
+2025-04-01,24-290,Arsenal FC,Fulham FC,home
+2025-04-01,24-291,Nottingham Forest FC,Manchester United FC,home
+2025-04-01,24-292,Wolverhampton Wanderers FC,West Ham United FC,home
+2025-04-02,24-293,AFC Bournemouth,Ipswich Town FC,away
+2025-04-02,24-294,Brighton & Hove Albion FC,Aston Villa FC,away
+2025-04-02,24-295,Liverpool FC,Everton FC,home
+2025-04-02,24-296,Manchester City FC,Leicester City FC,home
+2025-04-02,24-297,Newcastle United FC,Brentford FC,home
+2025-04-02,24-298,Southampton FC,Crystal Palace FC,draw
+2025-04-03,24-299,Chelsea FC,Tottenham Hotspur FC,home
+2025-04-05,24-300,Aston Villa FC,Nottingham Forest FC,home
+2025-04-05,24-301,Crystal Palace FC,Brighton & Hove Albion FC,home
+2025-04-05,24-302,Everton FC,Arsenal FC,draw
+2025-04-05,24-303,Ipswich Town FC,Wolverhampton Wanderers FC,away
+2025-04-05,24-304,West Ham United FC,AFC Bournemouth,draw
+2025-04-06,24-305,Brentford FC,Chelsea FC,draw
+2025-04-06,24-306,Fulham FC,Liverpool FC,home
+2025-04-06,24-307,Manchester United FC,Manchester City FC,draw
+2025-04-06,24-308,Tottenham Hotspur FC,Southampton FC,home
+2025-04-07,24-309,Leicester City FC,Newcastle United FC,away
+2025-04-12,24-310,Arsenal FC,Brentford FC,draw
+2025-04-12,24-311,Brighton & Hove Albion FC,Leicester City FC,draw
+2025-04-12,24-312,Manchester City FC,Crystal Palace FC,home
+2025-04-12,24-313,Nottingham Forest FC,Everton FC,away
+2025-04-12,24-314,Southampton FC,Aston Villa FC,away
+2025-04-13,24-315,Chelsea FC,Ipswich Town FC,draw
+2025-04-13,24-316,Liverpool FC,West Ham United FC,home
+2025-04-13,24-317,Newcastle United FC,Manchester United FC,home
+2025-04-13,24-318,Wolverhampton Wanderers FC,Tottenham Hotspur FC,home
+2025-04-14,24-319,AFC Bournemouth,Fulham FC,home
+2025-04-16,24-320,Newcastle United FC,Crystal Palace FC,home
+2025-04-19,24-321,Aston Villa FC,Newcastle United FC,home
+2025-04-19,24-322,Brentford FC,Brighton & Hove Albion FC,home
+2025-04-19,24-323,Crystal Palace FC,AFC Bournemouth,draw
+2025-04-19,24-324,Everton FC,Manchester City FC,away
+2025-04-19,24-325,West Ham United FC,Southampton FC,draw
+2025-04-20,24-326,Fulham FC,Chelsea FC,away
+2025-04-20,24-327,Ipswich Town FC,Arsenal FC,away
+2025-04-20,24-328,Leicester City FC,Liverpool FC,away
+2025-04-20,24-329,Manchester United FC,Wolverhampton Wanderers FC,away
+2025-04-21,24-330,Tottenham Hotspur FC,Nottingham Forest FC,away
+2025-04-22,24-331,Manchester City FC,Aston Villa FC,home
+2025-04-23,24-332,Arsenal FC,Crystal Palace FC,draw
+2025-04-26,24-333,Brighton & Hove Albion FC,West Ham United FC,home
+2025-04-26,24-334,Chelsea FC,Everton FC,home
+2025-04-26,24-335,Newcastle United FC,Ipswich Town FC,home
+2025-04-26,24-336,Southampton FC,Fulham FC,away
+2025-04-26,24-337,Wolverhampton Wanderers FC,Leicester City FC,home
+2025-04-27,24-338,AFC Bournemouth,Manchester United FC,draw
+2025-04-27,24-339,Liverpool FC,Tottenham Hotspur FC,home
+2025-05-01,24-340,Nottingham Forest FC,Brentford FC,away
+2025-05-02,24-341,Manchester City FC,Wolverhampton Wanderers FC,home
+2025-05-03,24-342,Arsenal FC,AFC Bournemouth,away
+2025-05-03,24-343,Aston Villa FC,Fulham FC,home
+2025-05-03,24-344,Everton FC,Ipswich Town FC,draw
+2025-05-03,24-345,Leicester City FC,Southampton FC,home
+2025-05-04,24-346,Brentford FC,Manchester United FC,home
+2025-05-04,24-347,Brighton & Hove Albion FC,Newcastle United FC,draw
+2025-05-04,24-348,Chelsea FC,Liverpool FC,home
+2025-05-04,24-349,West Ham United FC,Tottenham Hotspur FC,draw
+2025-05-05,24-350,Crystal Palace FC,Nottingham Forest FC,draw
+2025-05-10,24-351,AFC Bournemouth,Aston Villa FC,away
+2025-05-10,24-352,Fulham FC,Everton FC,away
+2025-05-10,24-353,Ipswich Town FC,Brentford FC,away
+2025-05-10,24-354,Southampton FC,Manchester City FC,draw
+2025-05-10,24-355,Wolverhampton Wanderers FC,Brighton & Hove Albion FC,away
+2025-05-11,24-356,Liverpool FC,Arsenal FC,draw
+2025-05-11,24-357,Manchester United FC,West Ham United FC,away
+2025-05-11,24-358,Newcastle United FC,Chelsea FC,home
+2025-05-11,24-359,Nottingham Forest FC,Leicester City FC,draw
+2025-05-11,24-360,Tottenham Hotspur FC,Crystal Palace FC,away
+2025-05-16,24-361,Aston Villa FC,Tottenham Hotspur FC,home
+2025-05-16,24-362,Chelsea FC,Manchester United FC,home
+2025-05-18,24-363,Arsenal FC,Newcastle United FC,home
+2025-05-18,24-364,Brentford FC,Fulham FC,away
+2025-05-18,24-365,Everton FC,Southampton FC,home
+2025-05-18,24-366,Leicester City FC,Ipswich Town FC,home
+2025-05-18,24-367,West Ham United FC,Nottingham Forest FC,away
+2025-05-19,24-368,Brighton & Hove Albion FC,Liverpool FC,home
+2025-05-20,24-369,Crystal Palace FC,Wolverhampton Wanderers FC,home
+2025-05-20,24-370,Manchester City FC,AFC Bournemouth,home
+2025-05-25,24-371,AFC Bournemouth,Leicester City FC,home
+2025-05-25,24-372,Fulham FC,Manchester City FC,away
+2025-05-25,24-373,Ipswich Town FC,West Ham United FC,away
+2025-05-25,24-374,Liverpool FC,Crystal Palace FC,draw
+2025-05-25,24-375,Manchester United FC,Aston Villa FC,home
+2025-05-25,24-376,Newcastle United FC,Everton FC,away
+2025-05-25,24-377,Nottingham Forest FC,Chelsea FC,away
+2025-05-25,24-378,Southampton FC,Arsenal FC,away
+2025-05-25,24-379,Tottenham Hotspur FC,Brighton & Hove Albion FC,away
+2025-05-25,24-380,Wolverhampton Wanderers FC,Brentford FC,draw
